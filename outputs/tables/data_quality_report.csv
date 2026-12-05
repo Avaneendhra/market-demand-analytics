@@ -1,0 +1,21 @@
+table,check,rows_affected,action
+customers,exact duplicate rows,662,dropped
+customers,duplicate customer_id,0,kept first record
+customers,signup_date in dd/mm/yyyy format,6645,parsed to ISO date
+customers,unparseable signup_date,0,flagged
+customers,non-standard city label (alias/case/space),4552,mapped to canonical city
+customers,city not in reference table,0,flagged
+customers,non-standard gender code,8915,mapped to Male/Female/Other
+customers,missing age,1726,imputed with channel median (+flag)
+products,inconsistent category casing,48,standardised
+products,missing unit_cost,9,imputed via category median cost ratio (+flag)
+orders,exact duplicate rows,1033,dropped
+orders,duplicate order_id,0,kept first
+orders,non-standard payment_method label,10253,standardised
+orders,orphan customer_id (FK violation),0,dropped
+order_items,exact duplicate rows,678,dropped
+order_items,"duplicate (order_id, line_no)",0,kept first
+order_items,non-positive quantity (sign error),934,absolute value taken
+order_items,unit_price > list_price (100x typo),360,recomputed from list_price & discount
+order_items,orphan order_id/product_id,0,dropped
+ab_test_sessions,duplicate session_id,0,dropped

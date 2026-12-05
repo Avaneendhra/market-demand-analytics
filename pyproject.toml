@@ -1,0 +1,10 @@
+[project]
+name = "market-demand-analytics"
+version = "1.0.0"
+description = "End-to-end retail demand & customer analytics: DuckDB SQL, forecasting, churn ML, pricing, A/B testing, dashboard"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

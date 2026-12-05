@@ -1,0 +1,8 @@
+category,next13w_units,avg_weekly,peak_week_units,peak_week,forecast_error_sd,safety_stock,reorder_point,service_level,lead_time_weeks
+Appliances,1226.9,94.4,114.7,2027-01-18,21.5,51.0,240.0,95%,2
+Beauty & Personal Care,8416.4,647.4,777.9,2027-02-22,60.1,140.0,1435.0,95%,2
+Electronics,6489.5,499.2,612.0,2026-12-21,63.5,148.0,1147.0,95%,2
+Fashion,17201.5,1323.2,2154.0,2026-12-21,209.5,488.0,3135.0,95%,2
+Grocery & Gourmet,14021.8,1078.6,1226.8,2026-11-30,126.7,295.0,2453.0,95%,2
+Home & Kitchen,5331.6,410.1,475.2,2027-02-08,46.0,107.0,928.0,95%,2
+Sports & Fitness,2409.9,185.4,232.2,2027-01-18,25.6,60.0,431.0,95%,2

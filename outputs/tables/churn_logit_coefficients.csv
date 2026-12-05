@@ -1,0 +1,32 @@
+feature,std_coef,odds_ratio_per_sd
+overdue_ratio,0.9033,2.4678
+recency_days,0.4049,1.4992
+avg_gap_days,0.3685,1.4455
+last_order_late,0.1849,1.2031
+frequency,-0.1554,0.8561
+orders_365d,-0.1494,0.8612
+orders_180d,-0.1471,0.8632
+orders_90d,-0.0818,0.9214
+loyalty_member,-0.0698,0.9326
+acq_Referral,-0.052,0.9494
+acq_Social Ads,0.0457,1.0468
+store_share,-0.0449,0.9561
+late_orders,-0.0421,0.9588
+cancel_rate,0.038,1.0387
+tenure_days,-0.0362,0.9645
+acq_Organic,-0.0342,0.9664
+acq_Affiliate,0.0299,1.0303
+contribution_365d,0.0293,1.0298
+age,-0.0264,0.9739
+app_share,-0.0251,0.9752
+avg_order_value,-0.0197,0.9805
+net_revenue_365d,-0.0179,0.9823
+acq_Influencer,0.0168,1.017
+cod_share,-0.0165,0.9836
+acq_Paid Search,-0.0156,0.9845
+return_rate,-0.0136,0.9865
+discount_rate,0.0126,1.0127
+acq_Offline Store,0.0096,1.0096
+late_rate,0.0091,1.0091
+tier,-0.0082,0.9918
+avg_categories,-0.0047,0.9953

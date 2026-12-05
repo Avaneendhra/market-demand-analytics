@@ -1,0 +1,25 @@
+category,model,wape,bias
+Appliances,seasonal_naive,0.203,-0.0829
+Appliances,holt_winters,0.1988,-0.1716
+Appliances,gbm,0.1509,0.0906
+Beauty & Personal Care,seasonal_naive,0.1235,0.0189
+Beauty & Personal Care,holt_winters,0.089,-0.0454
+Beauty & Personal Care,gbm,0.1352,0.1061
+Electronics,seasonal_naive,0.2434,0.1501
+Electronics,holt_winters,0.1498,-0.094
+Electronics,gbm,0.0986,0.0658
+Fashion,seasonal_naive,0.2045,0.0661
+Fashion,holt_winters,0.1569,-0.0778
+Fashion,gbm,0.1469,0.0503
+Grocery & Gourmet,seasonal_naive,0.131,0.073
+Grocery & Gourmet,holt_winters,0.0954,-0.0502
+Grocery & Gourmet,gbm,0.1001,0.0498
+Home & Kitchen,seasonal_naive,0.1632,-0.0239
+Home & Kitchen,holt_winters,0.1338,-0.0893
+Home & Kitchen,gbm,0.0902,0.0269
+Sports & Fitness,seasonal_naive,0.2168,0.0166
+Sports & Fitness,holt_winters,0.1531,-0.0552
+Sports & Fitness,gbm,0.1285,0.0672
+ALL CATEGORIES,seasonal_naive,0.1729,0.0558
+ALL CATEGORIES,holt_winters,0.1275,-0.0708
+ALL CATEGORIES,gbm,0.1191,0.0597

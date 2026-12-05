@@ -1,0 +1,7 @@
+# normalise line endings in the repository (files were edited on Windows)
+* text=auto eol=lf
+*.png binary
+*.xlsx binary
+*.joblib binary
+*.duckdb binary
+*.parquet binary

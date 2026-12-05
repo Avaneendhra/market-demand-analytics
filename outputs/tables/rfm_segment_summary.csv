@@ -1,0 +1,9 @@
+segment,customers,avg_recency_days,avg_frequency,avg_monetary,total_revenue,customer_share,revenue_share,recommended_action
+Champions,6668,43.62,11.524,99030.415,660334804.0,0.171,0.387,Reward & early access; ask for referrals (best LTV:CAC channel)
+Can't Lose Them,3454,709.71,11.218,109960.727,379804351.0,0.089,0.223,"Priority outreach / service call, high-value win-back offer"
+Loyal Customers,7361,162.353,5.773,48585.81,357640151.0,0.189,0.21,"Upsell premium SKUs, loyalty-tier upgrade"
+At Risk,4442,751.931,4.256,24678.364,109621293.0,0.114,0.064,Win-back campaign with targeted (not blanket) discount
+Potential Loyalists,5990,171.333,1.619,14126.267,84616338.0,0.154,0.05,"Onboarding journeys, cross-sell complementary categories"
+Lost,4084,1020.55,1.344,11166.149,45602552.0,0.105,0.027,Suppress from paid retargeting to save spend
+Hibernating,3578,534.898,1.365,11121.042,39791090.0,0.092,0.023,Low-cost reactivation (email/push) only
+New Customers,3317,54.261,0.967,8204.632,27214763.0,0.085,0.016,Second-order nudge within 30 days; guarantee on-time delivery

@@ -1,0 +1,32 @@
+feature,importance,std
+recency_days,0.13171,0.00702
+overdue_ratio,0.02492,0.00194
+avg_gap_days,0.01254,0.00143
+tenure_days,0.00459,0.0014
+last_order_late,0.00413,0.00075
+orders_90d,0.00407,0.00074
+orders_365d,0.00392,0.00086
+frequency,0.00277,0.00083
+orders_180d,0.00066,0.00082
+loyalty_member,0.00032,0.00025
+store_share,0.00021,0.00016
+acq_Affiliate,0.00021,7e-05
+tier,0.0002,0.00016
+cancel_rate,0.00017,0.00012
+acq_Organic,0.00016,0.00018
+late_rate,0.00011,0.00024
+acq_Referral,0.00011,0.0001
+net_revenue_365d,8e-05,0.00014
+acq_Influencer,5e-05,4e-05
+acq_Offline Store,1e-05,1e-05
+late_orders,0.0,0.0
+acq_Paid Search,-5e-05,8e-05
+age,-0.00011,0.0002
+acq_Social Ads,-0.00011,0.00025
+return_rate,-0.00015,0.00015
+avg_order_value,-0.00021,0.0002
+app_share,-0.00021,0.00014
+discount_rate,-0.00029,0.00028
+cod_share,-0.00031,0.00013
+contribution_365d,-0.00053,0.00023
+avg_categories,-0.00068,0.00017

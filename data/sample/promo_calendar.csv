@@ -1,0 +1,201 @@
+event,start_date,end_date,category,discount_pct
+Republic Day Sale,2023-01-19,2023-01-26,Electronics,0.15
+Republic Day Sale,2023-01-19,2023-01-26,Fashion,0.25
+Republic Day Sale,2023-01-19,2023-01-26,Appliances,0.12
+Holi Sale,2023-03-02,2023-03-08,Beauty & Personal Care,0.15
+Holi Sale,2023-03-02,2023-03-08,Grocery & Gourmet,0.1
+Holi Sale,2023-03-02,2023-03-08,Fashion,0.15
+Summer Sale,2023-04-15,2023-05-10,Appliances,0.18
+Summer Sale,2023-04-15,2023-05-10,Home & Kitchen,0.1
+End of Season Sale,2023-06-20,2023-07-10,Fashion,0.4
+End of Season Sale,2023-06-20,2023-07-10,Sports & Fitness,0.2
+Independence Day Sale,2023-08-08,2023-08-15,Electronics,0.2
+Independence Day Sale,2023-08-08,2023-08-15,Fashion,0.3
+Independence Day Sale,2023-08-08,2023-08-15,Home & Kitchen,0.2
+Independence Day Sale,2023-08-08,2023-08-15,Beauty & Personal Care,0.15
+Independence Day Sale,2023-08-08,2023-08-15,Grocery & Gourmet,0.08
+Independence Day Sale,2023-08-08,2023-08-15,Sports & Fitness,0.2
+Independence Day Sale,2023-08-08,2023-08-15,Appliances,0.18
+Big Festive Sale,2023-10-15,2023-10-23,Electronics,0.3
+Big Festive Sale,2023-10-15,2023-10-23,Fashion,0.4
+Big Festive Sale,2023-10-15,2023-10-23,Home & Kitchen,0.3
+Big Festive Sale,2023-10-15,2023-10-23,Beauty & Personal Care,0.2
+Big Festive Sale,2023-10-15,2023-10-23,Grocery & Gourmet,0.1
+Big Festive Sale,2023-10-15,2023-10-23,Sports & Fitness,0.25
+Big Festive Sale,2023-10-15,2023-10-23,Appliances,0.25
+Diwali Week,2023-11-05,2023-11-13,Grocery & Gourmet,0.12
+Diwali Week,2023-11-05,2023-11-13,Home & Kitchen,0.2
+Diwali Week,2023-11-05,2023-11-13,Fashion,0.2
+Diwali Week,2023-11-05,2023-11-13,Beauty & Personal Care,0.15
+Year End Sale,2023-12-20,2023-12-31,Fashion,0.3
+Year End Sale,2023-12-20,2023-12-31,Electronics,0.12
+Republic Day Sale,2024-01-19,2024-01-26,Electronics,0.15
+Republic Day Sale,2024-01-19,2024-01-26,Fashion,0.25
+Republic Day Sale,2024-01-19,2024-01-26,Appliances,0.12
+Holi Sale,2024-03-19,2024-03-25,Beauty & Personal Care,0.15
+Holi Sale,2024-03-19,2024-03-25,Grocery & Gourmet,0.1
+Holi Sale,2024-03-19,2024-03-25,Fashion,0.15
+Summer Sale,2024-04-15,2024-05-10,Appliances,0.18
+Summer Sale,2024-04-15,2024-05-10,Home & Kitchen,0.1
+End of Season Sale,2024-06-20,2024-07-10,Fashion,0.4
+End of Season Sale,2024-06-20,2024-07-10,Sports & Fitness,0.2
+Independence Day Sale,2024-08-08,2024-08-15,Electronics,0.2
+Independence Day Sale,2024-08-08,2024-08-15,Fashion,0.3
+Independence Day Sale,2024-08-08,2024-08-15,Home & Kitchen,0.2
+Independence Day Sale,2024-08-08,2024-08-15,Beauty & Personal Care,0.15
+Independence Day Sale,2024-08-08,2024-08-15,Grocery & Gourmet,0.08
+Independence Day Sale,2024-08-08,2024-08-15,Sports & Fitness,0.2
+Independence Day Sale,2024-08-08,2024-08-15,Appliances,0.18
+Big Festive Sale,2024-10-04,2024-10-12,Electronics,0.3
+Big Festive Sale,2024-10-04,2024-10-12,Fashion,0.4
+Big Festive Sale,2024-10-04,2024-10-12,Home & Kitchen,0.3
+Big Festive Sale,2024-10-04,2024-10-12,Beauty & Personal Care,0.2
+Big Festive Sale,2024-10-04,2024-10-12,Grocery & Gourmet,0.1
+Big Festive Sale,2024-10-04,2024-10-12,Sports & Fitness,0.25
+Big Festive Sale,2024-10-04,2024-10-12,Appliances,0.25
+Diwali Week,2024-10-25,2024-11-02,Grocery & Gourmet,0.12
+Diwali Week,2024-10-25,2024-11-02,Home & Kitchen,0.2
+Diwali Week,2024-10-25,2024-11-02,Fashion,0.2
+Diwali Week,2024-10-25,2024-11-02,Beauty & Personal Care,0.15
+Year End Sale,2024-12-20,2024-12-31,Fashion,0.3
+Year End Sale,2024-12-20,2024-12-31,Electronics,0.12
+Republic Day Sale,2025-01-19,2025-01-26,Electronics,0.15
+Republic Day Sale,2025-01-19,2025-01-26,Fashion,0.25
+Republic Day Sale,2025-01-19,2025-01-26,Appliances,0.12
+Holi Sale,2025-03-08,2025-03-14,Beauty & Personal Care,0.15
+Holi Sale,2025-03-08,2025-03-14,Grocery & Gourmet,0.1
+Holi Sale,2025-03-08,2025-03-14,Fashion,0.15
+Summer Sale,2025-04-15,2025-05-10,Appliances,0.18
+Summer Sale,2025-04-15,2025-05-10,Home & Kitchen,0.1
+End of Season Sale,2025-06-20,2025-07-10,Fashion,0.4
+End of Season Sale,2025-06-20,2025-07-10,Sports & Fitness,0.2
+Independence Day Sale,2025-08-08,2025-08-15,Electronics,0.2
+Independence Day Sale,2025-08-08,2025-08-15,Fashion,0.3
+Independence Day Sale,2025-08-08,2025-08-15,Home & Kitchen,0.2
+Independence Day Sale,2025-08-08,2025-08-15,Beauty & Personal Care,0.15
+Independence Day Sale,2025-08-08,2025-08-15,Grocery & Gourmet,0.08
+Independence Day Sale,2025-08-08,2025-08-15,Sports & Fitness,0.2
+Independence Day Sale,2025-08-08,2025-08-15,Appliances,0.18
+Big Festive Sale,2025-09-22,2025-09-30,Electronics,0.3
+Big Festive Sale,2025-09-22,2025-09-30,Fashion,0.4
+Big Festive Sale,2025-09-22,2025-09-30,Home & Kitchen,0.3
+Big Festive Sale,2025-09-22,2025-09-30,Beauty & Personal Care,0.2
+Big Festive Sale,2025-09-22,2025-09-30,Grocery & Gourmet,0.1
+Big Festive Sale,2025-09-22,2025-09-30,Sports & Fitness,0.25
+Big Festive Sale,2025-09-22,2025-09-30,Appliances,0.25
+Diwali Week,2025-10-13,2025-10-21,Grocery & Gourmet,0.12
+Diwali Week,2025-10-13,2025-10-21,Home & Kitchen,0.2
+Diwali Week,2025-10-13,2025-10-21,Fashion,0.2
+Diwali Week,2025-10-13,2025-10-21,Beauty & Personal Care,0.15
+Year End Sale,2025-12-20,2025-12-31,Fashion,0.3
+Year End Sale,2025-12-20,2025-12-31,Electronics,0.12
+Republic Day Sale,2026-01-19,2026-01-26,Electronics,0.15
+Republic Day Sale,2026-01-19,2026-01-26,Fashion,0.25
+Republic Day Sale,2026-01-19,2026-01-26,Appliances,0.12
+Holi Sale,2026-02-26,2026-03-04,Beauty & Personal Care,0.15
+Holi Sale,2026-02-26,2026-03-04,Grocery & Gourmet,0.1
+Holi Sale,2026-02-26,2026-03-04,Fashion,0.15
+Summer Sale,2026-04-15,2026-05-10,Appliances,0.18
+Summer Sale,2026-04-15,2026-05-10,Home & Kitchen,0.1
+End of Season Sale,2026-06-20,2026-07-10,Fashion,0.4
+End of Season Sale,2026-06-20,2026-07-10,Sports & Fitness,0.2
+Independence Day Sale,2026-08-08,2026-08-15,Electronics,0.2
+Independence Day Sale,2026-08-08,2026-08-15,Fashion,0.3
+Independence Day Sale,2026-08-08,2026-08-15,Home & Kitchen,0.2
+Independence Day Sale,2026-08-08,2026-08-15,Beauty & Personal Care,0.15
+Independence Day Sale,2026-08-08,2026-08-15,Grocery & Gourmet,0.08
+Independence Day Sale,2026-08-08,2026-08-15,Sports & Fitness,0.2
+Independence Day Sale,2026-08-08,2026-08-15,Appliances,0.18
+Big Festive Sale,2026-10-11,2026-10-19,Electronics,0.3
+Big Festive Sale,2026-10-11,2026-10-19,Fashion,0.4
+Big Festive Sale,2026-10-11,2026-10-19,Home & Kitchen,0.3
+Big Festive Sale,2026-10-11,2026-10-19,Beauty & Personal Care,0.2
+Big Festive Sale,2026-10-11,2026-10-19,Grocery & Gourmet,0.1
+Big Festive Sale,2026-10-11,2026-10-19,Sports & Fitness,0.25
+Big Festive Sale,2026-10-11,2026-10-19,Appliances,0.25
+Diwali Week,2026-11-01,2026-11-09,Grocery & Gourmet,0.12
+Diwali Week,2026-11-01,2026-11-09,Home & Kitchen,0.2
+Diwali Week,2026-11-01,2026-11-09,Fashion,0.2
+Diwali Week,2026-11-01,2026-11-09,Beauty & Personal Care,0.15
+Year End Sale,2026-12-20,2026-12-31,Fashion,0.3
+Year End Sale,2026-12-20,2026-12-31,Electronics,0.12
+Republic Day Sale,2027-01-19,2027-01-26,Electronics,0.15
+Republic Day Sale,2027-01-19,2027-01-26,Fashion,0.25
+Republic Day Sale,2027-01-19,2027-01-26,Appliances,0.12
+Holi Sale,2027-03-16,2027-03-22,Beauty & Personal Care,0.15
+Holi Sale,2027-03-16,2027-03-22,Grocery & Gourmet,0.1
+Holi Sale,2027-03-16,2027-03-22,Fashion,0.15
+Flash Deal,2023-01-04,2023-01-06,Electronics,0.21
+Flash Deal,2023-01-11,2023-01-13,Home & Kitchen,0.17
+Flash Deal,2023-01-18,2023-01-20,Beauty & Personal Care,0.22
+Flash Deal,2023-01-25,2023-01-27,Grocery & Gourmet,0.08
+Flash Deal,2023-02-01,2023-02-03,Beauty & Personal Care,0.3
+Flash Deal,2023-02-08,2023-02-10,Sports & Fitness,0.19
+Flash Deal,2023-02-15,2023-02-17,Fashion,0.28
+Flash Deal,2023-02-22,2023-02-24,Electronics,0.22
+Flash Deal,2023-03-01,2023-03-03,Electronics,0.24
+Flash Deal,2023-03-08,2023-03-10,Home & Kitchen,0.29
+Flash Deal,2023-03-15,2023-03-17,Home & Kitchen,0.08
+Flash Deal,2023-03-22,2023-03-24,Beauty & Personal Care,0.11
+Flash Deal,2023-03-29,2023-03-31,Grocery & Gourmet,0.09
+Flash Deal,2023-04-05,2023-04-07,Sports & Fitness,0.27
+Flash Deal,2023-04-12,2023-04-14,Grocery & Gourmet,0.09
+Flash Deal,2023-04-19,2023-04-21,Home & Kitchen,0.1
+Flash Deal,2023-04-26,2023-04-28,Home & Kitchen,0.21
+Flash Deal,2023-05-03,2023-05-05,Sports & Fitness,0.27
+Flash Deal,2023-05-10,2023-05-12,Appliances,0.27
+Flash Deal,2023-05-17,2023-05-19,Grocery & Gourmet,0.13
+Flash Deal,2023-05-24,2023-05-26,Beauty & Personal Care,0.21
+Flash Deal,2023-05-31,2023-06-02,Electronics,0.09
+Flash Deal,2023-06-07,2023-06-09,Fashion,0.25
+Flash Deal,2023-06-14,2023-06-16,Fashion,0.19
+Flash Deal,2023-06-21,2023-06-23,Beauty & Personal Care,0.2
+Flash Deal,2023-06-28,2023-06-30,Appliances,0.22
+Flash Deal,2023-07-05,2023-07-07,Beauty & Personal Care,0.23
+Flash Deal,2023-07-12,2023-07-14,Home & Kitchen,0.14
+Flash Deal,2023-07-19,2023-07-21,Fashion,0.3
+Flash Deal,2023-07-26,2023-07-28,Home & Kitchen,0.12
+Flash Deal,2023-08-02,2023-08-04,Home & Kitchen,0.2
+Flash Deal,2023-08-09,2023-08-11,Beauty & Personal Care,0.28
+Flash Deal,2023-08-16,2023-08-18,Home & Kitchen,0.11
+Flash Deal,2023-08-23,2023-08-25,Home & Kitchen,0.27
+Flash Deal,2023-08-30,2023-09-01,Grocery & Gourmet,0.24
+Flash Deal,2023-09-06,2023-09-08,Home & Kitchen,0.25
+Flash Deal,2023-09-13,2023-09-15,Beauty & Personal Care,0.28
+Flash Deal,2023-09-20,2023-09-22,Electronics,0.1
+Flash Deal,2023-09-27,2023-09-29,Fashion,0.26
+Flash Deal,2023-10-04,2023-10-06,Appliances,0.21
+Flash Deal,2023-10-11,2023-10-13,Grocery & Gourmet,0.17
+Flash Deal,2023-10-18,2023-10-20,Home & Kitchen,0.1
+Flash Deal,2023-10-25,2023-10-27,Grocery & Gourmet,0.09
+Flash Deal,2023-11-01,2023-11-03,Grocery & Gourmet,0.13
+Flash Deal,2023-11-08,2023-11-10,Appliances,0.11
+Flash Deal,2023-11-15,2023-11-17,Fashion,0.26
+Flash Deal,2023-11-22,2023-11-24,Grocery & Gourmet,0.12
+Flash Deal,2023-11-29,2023-12-01,Home & Kitchen,0.2
+Flash Deal,2023-12-06,2023-12-08,Appliances,0.18
+Flash Deal,2023-12-13,2023-12-15,Fashion,0.29
+Flash Deal,2023-12-20,2023-12-22,Fashion,0.12
+Flash Deal,2023-12-27,2023-12-29,Fashion,0.28
+Flash Deal,2024-01-03,2024-01-05,Sports & Fitness,0.25
+Flash Deal,2024-01-10,2024-01-12,Appliances,0.26
+Flash Deal,2024-01-17,2024-01-19,Grocery & Gourmet,0.23
+Flash Deal,2024-01-24,2024-01-26,Grocery & Gourmet,0.25
+Flash Deal,2024-01-31,2024-02-02,Home & Kitchen,0.2
+Flash Deal,2024-02-07,2024-02-09,Fashion,0.14
+Flash Deal,2024-02-14,2024-02-16,Grocery & Gourmet,0.1
+Flash Deal,2024-02-21,2024-02-23,Beauty & Personal Care,0.19
+Flash Deal,2024-02-28,2024-03-01,Home & Kitchen,0.23
+Flash Deal,2024-03-06,2024-03-08,Grocery & Gourmet,0.26
+Flash Deal,2024-03-13,2024-03-15,Appliances,0.24
+Flash Deal,2024-03-20,2024-03-22,Fashion,0.1
+Flash Deal,2024-03-27,2024-03-29,Electronics,0.2
+Flash Deal,2024-04-03,2024-04-05,Fashion,0.09
+Flash Deal,2024-04-10,2024-04-12,Grocery & Gourmet,0.08
+Flash Deal,2024-04-17,2024-04-19,Home & Kitchen,0.25
+Flash Deal,2024-04-24,2024-04-26,Fashion,0.18
+Flash Deal,2024-05-01,2024-05-03,Grocery & Gourmet,0.19
+Flash Deal,2024-05-08,2024-05-10,Beauty & Personal Care,0.18
+Flash Deal,2024-05-15,2024-05-17,Sports & Fitness,0.15
+Flash Deal,2024-05-22,2024-05-24,Home & Kitchen,0.15
+Flash Deal,2024-05-29,2024-05-31,Beauty & Personal Care,0.13

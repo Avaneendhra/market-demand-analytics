@@ -1,0 +1,363 @@
+product_id,product_name,category,sub_category,net_revenue,net_units,revenue_rank,cumulative_share,abc_class,sku_percentile
+P0015,Kavya Laptops A91,Electronics,Laptops,104941792.0,1329.0,1,0.14815585401593762,A,0.0028
+P0016,Kosmo Laptops B36,Electronics,Laptops,46364187.0,663.0,2,0.21361238558288126,A,0.0055
+P0001,Lotus Smartphones A13,Electronics,Smartphones,43179254.0,1317.0,3,0.2745724581166254,A,0.0083
+P0017,Ekam Laptops C31,Electronics,Laptops,34301812.0,414.0,4,0.32299943991577496,A,0.011
+P0321,Trident Air Conditioners A17,Appliances,Air Conditioners,27218932.0,637.0,5,0.36142687705980364,A,0.0138
+P0002,Aarav Smartphones B79,Electronics,Smartphones,24147594.0,609.0,6,0.3955182275438904,A,0.0166
+P0322,Rudra Air Conditioners B92,Appliances,Air Conditioners,14962542.0,306.0,7,0.41664220633262056,A,0.0193
+P0019,Indus Laptops E63,Electronics,Laptops,14651229.0,224.0,8,0.43732667629934335,A,0.0221
+P0003,Tara Smartphones C27,Electronics,Smartphones,14004046.0,383.0,9,0.4570974592759527,A,0.0249
+P0018,Orbit Laptops D40,Electronics,Laptops,11589634.0,311.0,10,0.47345959766026907,A,0.0276
+P0354,Saffron Washing Machines A29,Appliances,Washing Machines,10502835.0,633.0,11,0.48828740324046616,A,0.0304
+P0022,Indus Laptops H66,Electronics,Laptops,9405310.0,124.0,12,0.501565733148675,A,0.0331
+P0340,Kosmo Refrigerators A73,Appliances,Refrigerators,9225424.0,623.0,13,0.5145901016612608,A,0.0359
+P0323,Aarav Air Conditioners C76,Appliances,Air Conditioners,8927998.0,204.0,14,0.5271945668903526,A,0.0387
+P0108,Kavya Winter Wear A45,Fashion,Winter Wear,8821910.0,2357.0,15,0.5396492580595461,A,0.0414
+P0341,Kosmo Refrigerators B65,Appliances,Refrigerators,8757937.0,315.0,16,0.552013632737394,A,0.0442
+P0023,Orbit Laptops I35,Electronics,Laptops,7449065.0,113.0,17,0.5625301539980109,A,0.047
+P0026,Vayu Laptops L89,Electronics,Laptops,7331860.0,93.0,18,0.572881206320667,A,0.0497
+P0090,Vayu Footwear A79,Fashion,Footwear,6917899.0,3848.0,19,0.5826478323216885,A,0.0525
+P0355,Nimbus Washing Machines B69,Appliances,Washing Machines,6900733.0,284.0,20,0.5923902235222406,A,0.0552
+P0021,Trident Laptops G97,Electronics,Laptops,6893353.0,175.0,21,0.602122195706862,A,0.058
+P0266,Rudra Dry Fruits A76,Grocery & Gourmet,Dry Fruits,6735691.0,4180.0,22,0.6116315821340774,A,0.0608
+P0020,Vayu Laptops F43,Electronics,Laptops,6293642.0,170.0,23,0.6205168878603278,A,0.0635
+P0324,Kosmo Air Conditioners D18,Appliances,Air Conditioners,6093944.0,161.0,24,0.6291202617920908,A,0.0663
+P0325,Nimbus Air Conditioners E62,Appliances,Air Conditioners,5996194.0,130.0,25,0.6375856331754501,A,0.0691
+P0330,Nimbus Air Coolers A41,Appliances,Air Coolers,5491747.0,539.0,26,0.6453388309369716,A,0.0718
+P0099,Ekam Ethnic Wear A42,Fashion,Ethnic Wear,5203126.0,3568.0,27,0.6526845562327864,A,0.0746
+P0005,Lotus Smartphones E17,Electronics,Smartphones,5150246.0,238.0,28,0.6599556260323394,A,0.0773
+P0101,Kavya Ethnic Wear C85,Fashion,Ethnic Wear,4845100.0,1092.0,29,0.6667958935236037,A,0.0801
+P0025,Orbit Laptops K27,Electronics,Laptops,4621031.0,84.0,30,0.6733198224673663,A,0.0829
+P0024,Indus Laptops J90,Electronics,Laptops,4558076.0,110.0,31,0.6797548721227938,A,0.0856
+P0004,Rudra Smartphones D53,Electronics,Smartphones,4476483.0,291.0,32,0.6860747295333937,A,0.0884
+P0109,Kosmo Winter Wear B44,Fashion,Winter Wear,4335093.0,1080.0,33,0.692194973846103,A,0.0912
+P0012,Indus Smartphones L38,Electronics,Smartphones,4193028.0,112.0,34,0.6981146521021474,A,0.0939
+P0042,Nimbus Smartwatches A44,Electronics,Smartwatches,4148726.0,1333.0,35,0.7039717852032109,A,0.0967
+P0091,Indus Footwear B40,Fashion,Footwear,4127203.0,1823.0,36,0.7097985323313917,A,0.0994
+P0006,Tara Smartphones F23,Electronics,Smartphones,3770383.0,201.0,37,0.7151215242746983,A,0.1022
+P0100,Zenith Ethnic Wear B15,Fashion,Ethnic Wear,3750380.0,1530.0,38,0.7204162761671026,A,0.105
+P0342,Lotus Refrigerators C88,Appliances,Refrigerators,3618010.0,204.0,39,0.7255241493144203,A,0.1077
+P0329,Trident Air Conditioners I47,Appliances,Air Conditioners,3550850.0,73.0,40,0.7305372065931878,A,0.1105
+P0027,Mira Laptops M57,Electronics,Laptops,3304366.0,85.0,41,0.7352022800341981,A,0.1133
+P0344,Mira Refrigerators E96,Appliances,Refrigerators,3064649.0,97.0,42,0.7395289232256359,A,0.116
+P0103,Vayu Ethnic Wear E94,Fashion,Ethnic Wear,2729826.0,566.0,43,0.7433828663939107,A,0.1188
+P0356,Lotus Washing Machines C79,Appliances,Washing Machines,2728699.0,178.0,44,0.7472352184739803,A,0.1215
+P0173,Trident Skincare A71,Beauty & Personal Care,Skincare,2607813.0,1618.0,45,0.7509169048142409,A,0.1243
+P0326,Rudra Air Conditioners F15,Appliances,Air Conditioners,2575131.0,95.0,46,0.7545524510083436,A,0.1271
+P0343,Lotus Refrigerators D60,Appliances,Refrigerators,2545017.0,138.0,47,0.7581454825350025,A,0.1298
+P0312,Aarav Outdoor & Cycling C36,Sports & Fitness,Outdoor & Cycling,2398419.0,230.0,48,0.7615315483574067,A,0.1326
+P0331,Trident Air Coolers B28,Appliances,Air Coolers,2237041.0,299.0,49,0.7646897822078793,A,0.1354
+P0028,Saffron Headphones A37,Electronics,Headphones,2205362.0,1647.0,50,0.7678032919383431,A,0.1381
+P0077,Rudra Women's Apparel B39,Fashion,Women's Apparel,2199891.0,1169.0,51,0.7709090777614684,A,0.1409
+P0094,Lotus Footwear E35,Fashion,Footwear,2193786.0,641.0,52,0.7740062446019033,A,0.1436
+P0357,Nimbus Washing Machines D38,Appliances,Washing Machines,2185767.0,141.0,53,0.7770920902921012,A,0.1464
+P0066,Sarvam Men's Apparel A51,Fashion,Men's Apparel,2174884.0,2789.0,54,0.7801625714632785,A,0.1492
+P0345,Kosmo Refrigerators F80,Appliances,Refrigerators,2060289.0,80.0,55,0.7830712684704216,A,0.1519
+P0277,Ekam Sweets & Gifting B73,Grocery & Gourmet,Sweets & Gifting,2036505.0,1615.0,56,0.7859463874457363,A,0.1547
+P0106,Trident Ethnic Wear H93,Fashion,Ethnic Wear,2011666.0,393.0,57,0.7887864389499534,A,0.1575
+P0346,Kavya Refrigerators G79,Appliances,Refrigerators,1964711.0,66.0,58,0.7915601998182593,A,0.1602
+P0102,Rudra Ethnic Wear D60,Fashion,Ethnic Wear,1942853.0,733.0,59,0.7943031017637724,A,0.163
+P0348,Mira Refrigerators I35,Appliances,Refrigerators,1942361.0,67.0,60,0.7970453091082234,A,0.1657
+P0221,Aarav Grooming B17,Beauty & Personal Care,Grooming,1904393.0,908.0,61,0.7997339135804719,A,0.1685
+P0327,Vayu Air Conditioners G87,Appliances,Air Conditioners,1904040.0,78.0,62,0.8024220196905764,B,0.1713
+P0110,Zenith Winter Wear C53,Fashion,Winter Wear,1896730.0,675.0,63,0.8050998056101044,B,0.174
+P0067,Trident Men's Apparel B19,Fashion,Men's Apparel,1881360.0,1317.0,64,0.8077558923053976,B,0.1768
+P0043,Vayu Smartwatches B32,Electronics,Smartwatches,1871766.0,596.0,65,0.8103984342799809,B,0.1796
+P0207,Ekam Fragrances B96,Beauty & Personal Care,Fragrances,1851664.0,754.0,66,0.8130125964363749,B,0.1823
+P0222,Sarvam Grooming C83,Beauty & Personal Care,Grooming,1844935.0,662.0,67,0.8156172586526338,B,0.1851
+P0142,Kosmo Furnishing B35,Home & Kitchen,Furnishing,1805509.0,573.0,68,0.818166259605738,B,0.1878
+P0315,Aarav Outdoor & Cycling F11,Sports & Fitness,Outdoor & Cycling,1802785.0,102.0,69,0.8207114148407669,B,0.1906
+P0332,Tara Air Coolers C23,Appliances,Air Coolers,1786044.0,145.0,70,0.8232329352864064,B,0.1934
+P0161,Saffron Small Appliances A43,Home & Kitchen,Small Appliances,1714682.0,1132.0,71,0.8256537075186526,B,0.1961
+P0092,Rudra Footwear C26,Fashion,Footwear,1711712.0,1144.0,72,0.8280702867322925,B,0.1989
+P0014,Kosmo Smartphones N66,Electronics,Smartphones,1698117.0,71.0,73,0.8304676726503258,B,0.2017
+P0358,Zenith Washing Machines E23,Appliances,Washing Machines,1697119.0,111.0,74,0.8328636496011642,B,0.2044
+P0232,Rudra Staples A14,Grocery & Gourmet,Staples,1669184.0,2926.0,75,0.8352201881766608,B,0.2072
+P0047,Trident Smartwatches F66,Electronics,Smartwatches,1650114.0,171.0,76,0.8375498039020494,B,0.2099
+P0359,Sarvam Washing Machines F48,Appliances,Washing Machines,1615484.0,99.0,77,0.8398305293128474,B,0.2127
+P0011,Kavya Smartphones K93,Electronics,Smartphones,1586018.0,100.0,78,0.8420696548966249,B,0.2155
+P0008,Indus Smartphones H13,Electronics,Smartphones,1570249.0,120.0,79,0.8442865179516476,B,0.2182
+P0117,Trident Cookware A61,Home & Kitchen,Cookware,1558907.0,1197.0,80,0.846487368475683,B,0.221
+P0268,Vayu Dry Fruits C24,Grocery & Gourmet,Dry Fruits,1549681.0,1273.0,81,0.8486751938180144,B,0.2238
+P0318,Rudra Outdoor & Cycling I79,Sports & Fitness,Outdoor & Cycling,1499838.0,93.0,82,0.8507926512726722,B,0.2265
+P0111,Rudra Winter Wear D51,Fashion,Winter Wear,1474923.0,544.0,83,0.8528749339601335,B,0.2293
+P0076,Trident Women's Apparel A85,Fashion,Women's Apparel,1425957.0,2564.0,84,0.854888086900432,B,0.232
+P0010,Nimbus Smartphones J95,Electronics,Smartphones,1396370.0,102.0,85,0.856859469187026,B,0.2348
+P0162,Mira Small Appliances B28,Home & Kitchen,Small Appliances,1370810.0,513.0,86,0.8587947661013725,B,0.2376
+P0080,Saffron Women's Apparel E40,Fashion,Women's Apparel,1369087.0,432.0,87,0.8607276305002111,B,0.2403
+P0009,Aarav Smartphones I94,Electronics,Smartphones,1365890.0,112.0,88,0.8626559814039371,B,0.2431
+P0267,Zenith Dry Fruits B19,Grocery & Gourmet,Dry Fruits,1358109.0,1994.0,89,0.8645733471636311,B,0.2459
+P0007,Lotus Smartphones G32,Electronics,Smartphones,1322253.0,165.0,90,0.8664400917532425,B,0.2486
+P0328,Rudra Air Conditioners H64,Appliances,Air Conditioners,1285290.0,52.0,91,0.868254652320382,B,0.2514
+P0070,Tara Men's Apparel E75,Fashion,Men's Apparel,1251308.0,479.0,92,0.870021237413354,B,0.2541
+P0113,Nimbus Winter Wear F25,Fashion,Winter Wear,1141160.0,316.0,93,0.8716323165758751,B,0.2569
+P0333,Indus Air Coolers D13,Appliances,Air Coolers,1118539.0,122.0,94,0.8732114596192408,B,0.2597
+P0316,Vayu Outdoor & Cycling G83,Sports & Fitness,Outdoor & Cycling,1112961.0,98.0,95,0.8747827276936553,B,0.2624
+P0361,Zenith Washing Machines H31,Appliances,Washing Machines,1109947.0,48.0,96,0.8763497406306692,B,0.2652
+P0031,Indus Headphones D93,Electronics,Headphones,1109756.0,364.0,97,0.8779164839156448,B,0.268
+P0127,Kavya Home Decor A39,Home & Kitchen,Home Decor,1103920.0,1265.0,98,0.8794749879896488,B,0.2707
+P0053,Vayu Mobile Accessories B84,Electronics,Mobile Accessories,1091721.0,682.0,99,0.8810162696279701,B,0.2735
+P0119,Tara Cookware C92,Home & Kitchen,Cookware,1086529.0,356.0,100,0.8825502212485797,B,0.2762
+P0310,Ekam Outdoor & Cycling A42,Sports & Fitness,Outdoor & Cycling,1073918.0,802.0,101,0.8840663687757069,B,0.279
+P0276,Sarvam Sweets & Gifting A85,Grocery & Gourmet,Sweets & Gifting,1061158.0,3631.0,102,0.8855645018525258,B,0.2818
+P0349,Zenith Refrigerators J92,Appliances,Refrigerators,1060828.0,55.0,103,0.8870621690383883,B,0.2845
+P0362,Kosmo Washing Machines I85,Appliances,Washing Machines,1057755.0,45.0,104,0.8885554977911947,B,0.2873
+P0220,Trident Grooming A44,Beauty & Personal Care,Grooming,1041367.0,2066.0,105,0.8900256901167557,B,0.2901
+P0112,Nimbus Winter Wear E92,Fashion,Winter Wear,1027659.0,458.0,106,0.8914765296143523,B,0.2928
+P0350,Trident Refrigerators K92,Appliances,Refrigerators,1012706.0,49.0,107,0.8929062586044677,B,0.2956
+P0347,Nimbus Refrigerators H12,Appliances,Refrigerators,1012479.0,59.0,108,0.8943356671180769,B,0.2983
+P0352,Zenith Refrigerators M91,Appliances,Refrigerators,1009359.0,39.0,109,0.8957606708444633,B,0.3011
+P0210,Vayu Fragrances E56,Beauty & Personal Care,Fragrances,1001700.0,273.0,110,0.8971748616652925,B,0.3039
+P0208,Ekam Fragrances C52,Beauty & Personal Care,Fragrances,988651.0,426.0,111,0.8985706300282791,B,0.3066
+P0166,Kavya Small Appliances F84,Home & Kitchen,Small Appliances,966870.0,180.0,112,0.8999356481763624,B,0.3094
+P0044,Nimbus Smartwatches C48,Electronics,Smartwatches,960177.0,395.0,113,0.9012912172087786,B,0.3122
+P0317,Mira Outdoor & Cycling H89,Sports & Fitness,Outdoor & Cycling,926770.0,78.0,114,0.9025996225467239,B,0.3149
+P0013,Nimbus Smartphones M74,Electronics,Smartphones,914262.0,67.0,115,0.9038903692056367,B,0.3177
+P0360,Kavya Washing Machines G91,Appliances,Washing Machines,905977.0,65.0,116,0.9051694191779661,B,0.3204
+P0105,Trident Ethnic Wear G18,Fashion,Ethnic Wear,905070.0,398.0,117,0.9064471886560612,B,0.3232
+P0164,Lotus Small Appliances D89,Home & Kitchen,Small Appliances,899952.0,229.0,118,0.9077177325889622,B,0.326
+P0285,Rudra Fitness Equipment A40,Sports & Fitness,Fitness Equipment,896202.0,727.0,119,0.9089829823064511,B,0.3287
+P0081,Indus Women's Apparel F42,Fashion,Women's Apparel,881726.0,307.0,120,0.9102277949406594,B,0.3315
+P0290,Trident Fitness Equipment F73,Sports & Fitness,Fitness Equipment,868429.0,126.0,121,0.9114538349929124,B,0.3343
+P0046,Nimbus Smartwatches E11,Electronics,Smartwatches,832275.0,205.0,122,0.9126288331614316,B,0.337
+P0051,Zenith Smartwatches J45,Electronics,Smartwatches,830929.0,102.0,123,0.9138019310595655,B,0.3398
+P0353,Rudra Refrigerators N91,Appliances,Refrigerators,820696.0,36.0,124,0.9149605821026834,B,0.3425
+P0279,Lotus Sweets & Gifting D11,Grocery & Gourmet,Sweets & Gifting,820006.0,744.0,125,0.9161182590101655,B,0.3453
+P0141,Vayu Furnishing A28,Home & Kitchen,Furnishing,799834.0,1124.0,126,0.917247457274104,B,0.3481
+P0068,Aarav Men's Apparel C86,Fashion,Men's Apparel,768491.0,845.0,127,0.9183324057797342,B,0.3508
+P0253,Mira Beverages A70,Grocery & Gourmet,Beverages,765329.0,3679.0,128,0.9194128902029292,B,0.3536
+P0107,Indus Ethnic Wear I50,Fashion,Ethnic Wear,759411.0,326.0,129,0.9204850196483088,B,0.3564
+P0072,Lotus Men's Apparel G56,Fashion,Men's Apparel,749520.0,361.0,130,0.9215431850711179,B,0.3591
+P0035,Ekam Headphones H98,Electronics,Headphones,733090.0,180.0,131,0.9225781547714689,B,0.3619
+P0144,Lotus Furnishing D35,Home & Kitchen,Furnishing,724371.0,228.0,132,0.9236008150680396,B,0.3646
+P0351,Tara Refrigerators L51,Appliances,Refrigerators,719140.0,46.0,133,0.9246160902870584,B,0.3674
+P0334,Kosmo Air Coolers E88,Appliances,Air Coolers,697905.0,74.0,134,0.9256013861289379,B,0.3702
+P0120,Vayu Cookware D41,Home & Kitchen,Cookware,691483.0,282.0,135,0.9265776154504508,B,0.3729
+P0104,Lotus Ethnic Wear F62,Fashion,Ethnic Wear,687708.0,455.0,136,0.9275485152617823,B,0.3757
+P0050,Sarvam Smartwatches I54,Electronics,Smartwatches,687509.0,123.0,137,0.9285191341267494,B,0.3785
+P0097,Kosmo Footwear H82,Fashion,Footwear,682921.0,424.0,138,0.9294832756956337,B,0.3812
+P0152,Trident Storage A14,Home & Kitchen,Storage,678803.0,1611.0,139,0.9304416035101004,B,0.384
+P0271,Tara Dry Fruits F73,Grocery & Gourmet,Dry Fruits,670106.0,621.0,140,0.9313876529801838,B,0.3867
+P0223,Vayu Grooming D34,Beauty & Personal Care,Grooming,660408.0,454.0,141,0.9323200109033166,B,0.3895
+P0093,Ekam Footwear D53,Fashion,Footwear,649193.0,833.0,142,0.9332365355928909,B,0.3923
+P0227,Aarav Grooming H74,Beauty & Personal Care,Grooming,647584.0,235.0,143,0.9341507887111058,B,0.395
+P0296,Nimbus Sportswear A53,Sports & Fitness,Sportswear,644747.0,969.0,144,0.9350610365788877,B,0.3978
+P0055,Kavya Mobile Accessories D53,Electronics,Mobile Accessories,640282.0,363.0,145,0.9359649808008526,B,0.4006
+P0293,Zenith Fitness Equipment I62,Sports & Fitness,Fitness Equipment,621441.0,69.0,146,0.9368423254727971,B,0.4033
+P0118,Saffron Cookware B53,Home & Kitchen,Cookware,620131.0,551.0,147,0.9377178206988245,B,0.4061
+P0069,Lotus Men's Apparel D26,Fashion,Men's Apparel,603980.0,656.0,148,0.9385705140920204,B,0.4088
+P0029,Aarav Headphones B14,Electronics,Headphones,603749.0,684.0,149,0.9394228813615471,B,0.4116
+P0282,Indus Sweets & Gifting G74,Grocery & Gourmet,Sweets & Gifting,584099.0,449.0,150,0.9402475069423153,B,0.4144
+P0278,Kosmo Sweets & Gifting C30,Grocery & Gourmet,Sweets & Gifting,582250.0,963.0,151,0.9410695221219377,B,0.4171
+P0311,Zenith Outdoor & Cycling B11,Sports & Fitness,Outdoor & Cycling,575448.0,343.0,152,0.9418819343006983,B,0.4199
+P0169,Ekam Small Appliances I25,Home & Kitchen,Small Appliances,556020.0,120.0,153,0.9426669182082529,B,0.4227
+P0033,Mira Headphones F11,Electronics,Headphones,545498.0,208.0,154,0.943437047253257,B,0.4254
+P0122,Saffron Cookware F67,Home & Kitchen,Cookware,541067.0,177.0,155,0.9442009206533305,B,0.4282
+P0083,Lotus Women's Apparel H86,Fashion,Women's Apparel,526061.0,230.0,156,0.9449436087210117,B,0.4309
+P0030,Indus Headphones C42,Electronics,Headphones,519888.0,463.0,157,0.9456775818042295,B,0.4337
+P0037,Ekam Headphones J80,Electronics,Headphones,510671.0,112.0,158,0.9463985424118602,B,0.4365
+P0292,Indus Fitness Equipment H77,Sports & Fitness,Fitness Equipment,506649.0,66.0,159,0.9471138247969877,B,0.4392
+P0174,Rudra Skincare B24,Beauty & Personal Care,Skincare,506618.0,789.0,160,0.9478290634166012,B,0.442
+P0048,Orbit Smartwatches G24,Electronics,Smartwatches,495521.0,131.0,161,0.9485286353939678,B,0.4448
+P0041,Indus Headphones N53,Electronics,Headphones,489013.0,94.0,162,0.9492190194369609,B,0.4475
+P0206,Rudra Fragrances A61,Beauty & Personal Care,Fragrances,486878.0,1493.0,163,0.9499063893066461,B,0.4503
+P0032,Lotus Headphones E59,Electronics,Headphones,482091.0,238.0,164,0.950587000933884,C,0.453
+P0045,Rudra Smartwatches D85,Electronics,Smartwatches,464277.0,268.0,165,0.9512424629202294,C,0.4558
+P0052,Trident Mobile Accessories A56,Electronics,Mobile Accessories,448937.0,1570.0,166,0.9518762680360631,C,0.4586
+P0054,Aarav Mobile Accessories C55,Electronics,Mobile Accessories,443004.0,497.0,167,0.9525016969972196,C,0.4613
+P0096,Trident Footwear G51,Fashion,Footwear,441443.0,461.0,168,0.9531249221529742,C,0.4641
+P0036,Kavya Headphones I72,Electronics,Headphones,440892.0,146.0,169,0.9537473694120109,C,0.4669
+P0034,Indus Headphones G80,Electronics,Headphones,438052.0,187.0,170,0.9543658071852422,C,0.4696
+P0225,Lotus Grooming F87,Beauty & Personal Care,Grooming,436313.0,269.0,171,0.9549817898543133,C,0.4724
+P0314,Nimbus Outdoor & Cycling E37,Sports & Fitness,Outdoor & Cycling,434723.0,139.0,172,0.9555955277760496,C,0.4751
+P0165,Indus Small Appliances E53,Home & Kitchen,Small Appliances,428761.0,188.0,173,0.9562008486011765,C,0.4779
+P0163,Zenith Small Appliances C97,Home & Kitchen,Small Appliances,426373.0,352.0,174,0.956802798069929,C,0.4807
+P0254,Nimbus Beverages B11,Grocery & Gourmet,Beverages,423221.0,1720.0,175,0.9574002975741539,C,0.4834
+P0336,Rudra Air Coolers G47,Appliances,Air Coolers,420130.0,76.0,176,0.9579934332330887,C,0.4862
+P0078,Lotus Women's Apparel C32,Fashion,Women's Apparel,413892.0,754.0,177,0.9585777621411596,C,0.489
+P0167,Vayu Small Appliances G16,Home & Kitchen,Small Appliances,406453.0,124.0,178,0.9591515887376441,C,0.4917
+P0075,Sarvam Men's Apparel J22,Fashion,Men's Apparel,406288.0,200.0,179,0.9597251823886505,C,0.4945
+P0089,Orbit Women's Apparel N42,Fashion,Women's Apparel,402111.0,145.0,180,0.9602928789895833,C,0.4972
+P0049,Mira Smartwatches H92,Electronics,Smartwatches,400906.0,124.0,181,0.9608588743826304,C,0.5
+P0214,Trident Fragrances I51,Beauty & Personal Care,Fragrances,399528.0,115.0,182,0.9614229243279876,C,0.5028
+P0237,Vayu Staples F74,Grocery & Gourmet,Staples,390403.0,466.0,183,0.961974091682509,C,0.5055
+P0320,Aarav Outdoor & Cycling K23,Sports & Fitness,Outdoor & Cycling,380844.0,44.0,184,0.9625117637289978,C,0.5083
+P0129,Indus Home Decor C70,Home & Kitchen,Home Decor,373377.0,362.0,185,0.9630388939337585,C,0.511
+P0211,Trident Fragrances F50,Beauty & Personal Care,Fragrances,368952.0,248.0,186,0.9635597769643331,C,0.5138
+P0132,Kavya Home Decor F39,Home & Kitchen,Home Decor,349795.0,165.0,187,0.9640536143190022,C,0.5166
+P0339,Nimbus Air Coolers J23,Appliances,Air Coolers,349533.0,50.0,188,0.9645470817844877,C,0.5193
+P0183,Trident Haircare A41,Beauty & Personal Care,Haircare,345940.0,1610.0,189,0.9650354766857132,C,0.5221
+P0085,Kavya Women's Apparel J17,Fashion,Women's Apparel,343866.0,198.0,190,0.9655209435328683,C,0.5249
+P0098,Tara Footwear I16,Fashion,Footwear,340845.0,374.0,191,0.9660021453600875,C,0.5276
+P0297,Nimbus Sportswear B62,Sports & Fitness,Sportswear,335897.0,446.0,192,0.9664763616465446,C,0.5304
+P0128,Tara Home Decor B21,Home & Kitchen,Home Decor,325426.0,536.0,193,0.9669357950717808,C,0.5331
+P0079,Tara Women's Apparel D51,Fashion,Women's Apparel,320989.0,568.0,194,0.9673889643813418,C,0.5359
+P0154,Tara Storage C65,Home & Kitchen,Storage,319482.0,512.0,195,0.9678400061222024,C,0.5387
+P0177,Zenith Skincare E55,Beauty & Personal Care,Skincare,319225.0,311.0,196,0.9682906850328336,C,0.5414
+P0273,Lotus Dry Fruits H26,Grocery & Gourmet,Dry Fruits,317674.0,418.0,197,0.9687391742559703,C,0.5442
+P0270,Trident Dry Fruits E35,Grocery & Gourmet,Dry Fruits,317476.0,732.0,198,0.9691873839445333,C,0.547
+P0130,Orbit Home Decor D75,Home & Kitchen,Home Decor,313386.0,259.0,199,0.9696298194088204,C,0.5497
+P0185,Lotus Haircare C80,Beauty & Personal Care,Haircare,307871.0,502.0,200,0.9700644688469751,C,0.5525
+P0156,Zenith Storage E11,Home & Kitchen,Storage,305805.0,274.0,201,0.9704962015253854,C,0.5552
+P0289,Trident Fitness Equipment E41,Sports & Fitness,Fitness Equipment,305262.0,120.0,202,0.9709271676014042,C,0.558
+P0335,Kosmo Air Coolers F39,Appliances,Air Coolers,302590.0,63.0,203,0.971354361372468,C,0.5608
+P0275,Saffron Dry Fruits J63,Grocery & Gourmet,Dry Fruits,294574.0,356.0,204,0.9717702382286675,C,0.5635
+P0195,Lotus Makeup A64,Beauty & Personal Care,Makeup,294543.0,2105.0,205,0.9721860713193528,C,0.5663
+P0201,Indus Makeup G64,Beauty & Personal Care,Makeup,292234.0,268.0,206,0.9725986445851351,C,0.5691
+P0255,Kosmo Beverages C26,Grocery & Gourmet,Beverages,288565.0,1049.0,207,0.9730060379905585,C,0.5718
+P0150,Trident Furnishing J27,Home & Kitchen,Furnishing,285232.0,99.0,208,0.9734087258973237,C,0.5746
+P0143,Aarav Furnishing C83,Home & Kitchen,Furnishing,281377.0,348.0,209,0.9738059713506455,C,0.5773
+P0059,Trident Mobile Accessories H59,Electronics,Mobile Accessories,280056.0,174.0,210,0.9742013518283515,C,0.5801
+P0178,Tara Skincare F63,Beauty & Personal Care,Skincare,279725.0,208.0,211,0.9745962650033105,C,0.5829
+P0337,Lotus Air Coolers H78,Appliances,Air Coolers,277425.0,44.0,212,0.9749879310594837,C,0.5856
+P0071,Aarav Men's Apparel F85,Fashion,Men's Apparel,276007.0,437.0,213,0.9753775951963356,C,0.5884
+P0287,Orbit Fitness Equipment C21,Sports & Fitness,Fitness Equipment,273317.0,216.0,214,0.9757634616159987,C,0.5912
+P0095,Tara Footwear F56,Fashion,Footwear,270946.0,511.0,215,0.9761459806797308,C,0.5939
+P0184,Kosmo Haircare B95,Beauty & Personal Care,Haircare,269524.0,707.0,216,0.9765264921769786,C,0.5967
+P0196,Lotus Makeup B12,Beauty & Personal Care,Makeup,265696.0,926.0,217,0.976901599339134,C,0.5994
+P0149,Kavya Furnishing I47,Home & Kitchen,Furnishing,256801.0,102.0,218,0.9772641486223322,C,0.6022
+P0274,Sarvam Dry Fruits I66,Grocery & Gourmet,Dry Fruits,247873.0,373.0,219,0.977614093437478,C,0.605
+P0140,Indus Home Decor N74,Home & Kitchen,Home Decor,246686.0,87.0,220,0.9779623624569719,C,0.6077
+P0284,Lotus Sweets & Gifting I16,Grocery & Gourmet,Sweets & Gifting,245961.0,327.0,221,0.9783096079281528,C,0.6105
+P0115,Lotus Winter Wear H79,Fashion,Winter Wear,226442.0,231.0,222,0.9786292966551671,C,0.6133
+P0125,Trident Cookware I52,Home & Kitchen,Cookware,225534.0,94.0,223,0.9789477034761563,C,0.616
+P0304,Trident Sportswear I45,Sports & Fitness,Sportswear,224302.0,82.0,224,0.9792643709709088,C,0.6188
+P0172,Saffron Small Appliances L31,Home & Kitchen,Small Appliances,223801.0,68.0,225,0.9795803311584823,C,0.6215
+P0153,Indus Storage B86,Home & Kitchen,Storage,222824.0,740.0,226,0.9798949120264672,C,0.6243
+P0121,Rudra Cookware E63,Home & Kitchen,Cookware,222580.0,213.0,227,0.9802091484175026,C,0.6271
+P0300,Orbit Sportswear E79,Sports & Fitness,Sportswear,221679.0,152.0,228,0.9805221127850484,C,0.6298
+P0114,Indus Winter Wear G46,Fashion,Winter Wear,221009.0,275.0,229,0.9808341312527739,C,0.6326
+P0302,Trident Sportswear G63,Sports & Fitness,Sportswear,220217.0,97.0,230,0.9811450315822043,C,0.6354
+P0176,Tara Skincare D39,Beauty & Personal Care,Skincare,215826.0,354.0,231,0.9814497327383352,C,0.6381
+P0213,Mira Fragrances H58,Beauty & Personal Care,Fragrances,214028.0,139.0,232,0.9817518954946499,C,0.6409
+P0233,Aarav Staples B25,Grocery & Gourmet,Staples,213992.0,1329.0,233,0.9820540074264966,C,0.6436
+P0171,Orbit Small Appliances K49,Home & Kitchen,Small Appliances,212303.0,70.0,234,0.9823537348437219,C,0.6464
+P0286,Saffron Fitness Equipment B10,Sports & Fitness,Fitness Equipment,211488.0,359.0,235,0.9826523116514643,C,0.6492
+P0338,Sarvam Air Coolers I55,Appliances,Air Coolers,211053.0,46.0,236,0.9829502743302189,C,0.6519
+P0040,Kavya Headphones M82,Electronics,Headphones,210672.0,75.0,237,0.9832476991166875,C,0.6547
+P0146,Aarav Furnishing F80,Home & Kitchen,Furnishing,207061.0,156.0,238,0.9835400259266623,C,0.6575
+P0056,Mira Mobile Accessories E27,Electronics,Mobile Accessories,205936.0,253.0,239,0.9838307644720135,C,0.6602
+P0212,Orbit Fragrances G55,Beauty & Personal Care,Fragrances,205903.0,179.0,240,0.984121456428269,C,0.663
+P0168,Aarav Small Appliances H10,Home & Kitchen,Small Appliances,205379.0,114.0,241,0.9844114086061577,C,0.6657
+P0234,Vayu Staples C54,Grocery & Gourmet,Staples,203521.0,862.0,242,0.9846987376767836,C,0.6685
+P0235,Rudra Staples D84,Grocery & Gourmet,Staples,202101.0,663.0,243,0.9849840620045068,C,0.6713
+P0272,Kosmo Dry Fruits G47,Grocery & Gourmet,Dry Fruits,202029.0,520.0,244,0.9852692846832942,C,0.674
+P0148,Lotus Furnishing H94,Home & Kitchen,Furnishing,201681.0,115.0,245,0.9855540160588914,C,0.6768
+P0086,Saffron Women's Apparel K27,Fashion,Women's Apparel,196419.0,168.0,246,0.9858313185914225,C,0.6796
+P0116,Kavya Winter Wear I96,Fashion,Winter Wear,192615.0,207.0,247,0.9861032506718398,C,0.6823
+P0243,Ekam Snacks B28,Grocery & Gourmet,Snacks,187685.0,1320.0,248,0.9863682226237289,C,0.6851
+P0073,Kavya Men's Apparel H11,Fashion,Men's Apparel,186774.0,306.0,249,0.9866319084342207,C,0.6878
+P0269,Ekam Dry Fruits D57,Grocery & Gourmet,Dry Fruits,186538.0,996.0,250,0.9868952610620891,C,0.6906
+P0283,Orbit Sweets & Gifting H85,Grocery & Gourmet,Sweets & Gifting,184128.0,332.0,251,0.9871552112741862,C,0.6934
+P0145,Kosmo Furnishing E34,Home & Kitchen,Furnishing,181981.0,203.0,252,0.9874121303714861,C,0.6961
+P0262,Sarvam Beverages J34,Grocery & Gourmet,Beverages,175880.0,355.0,253,0.9876604361332585,C,0.6989
+P0074,Aarav Men's Apparel I98,Fashion,Men's Apparel,173241.0,238.0,254,0.9879050161791717,C,0.7017
+P0299,Rudra Sportswear D59,Sports & Fitness,Sportswear,171717.0,199.0,255,0.9881474446559415,C,0.7044
+P0088,Sarvam Women's Apparel M72,Fashion,Women's Apparel,171178.0,146.0,256,0.9883891121774828,C,0.7072
+P0209,Nimbus Fragrances D94,Beauty & Personal Care,Fragrances,169988.0,318.0,257,0.988629099668,C,0.7099
+P0224,Lotus Grooming E30,Beauty & Personal Care,Grooming,169915.0,365.0,258,0.9888689840977906,C,0.7127
+P0298,Kavya Sportswear C36,Sports & Fitness,Sportswear,166731.0,263.0,259,0.9891043733857487,C,0.7155
+P0199,Vayu Makeup E40,Beauty & Personal Care,Makeup,165015.0,329.0,260,0.9893373400407344,C,0.7182
+P0226,Saffron Grooming G82,Beauty & Personal Care,Grooming,164952.0,241.0,261,0.9895702177529011,C,0.721
+P0182,Tara Skincare J66,Beauty & Personal Care,Skincare,164878.0,130.0,262,0.9898029909925504,C,0.7238
+P0245,Saffron Snacks D41,Grocery & Gourmet,Snacks,160362.0,564.0,263,0.990029388585053,C,0.7265
+P0139,Sarvam Home Decor M74,Home & Kitchen,Home Decor,153470.0,86.0,264,0.9902460561155237,C,0.7293
+P0082,Orbit Women's Apparel G53,Fashion,Women's Apparel,151403.0,332.0,265,0.9904598054744596,C,0.732
+P0319,Kosmo Outdoor & Cycling J78,Sports & Fitness,Outdoor & Cycling,151211.0,64.0,266,0.9906732837695663,C,0.7348
+P0281,Aarav Sweets & Gifting F44,Grocery & Gourmet,Sweets & Gifting,150608.0,532.0,267,0.9908859107548348,C,0.7376
+P0200,Mira Makeup F95,Beauty & Personal Care,Makeup,144477.0,247.0,268,0.9910898820508525,C,0.7403
+P0151,Zenith Furnishing K13,Home & Kitchen,Furnishing,143150.0,84.0,269,0.9912919799005098,C,0.7431
+P0039,Rudra Headphones L52,Electronics,Headphones,142774.0,99.0,270,0.9914935469168351,C,0.7459
+P0137,Mira Home Decor K28,Home & Kitchen,Home Decor,140922.0,69.0,271,0.9916924992966423,C,0.7486
+P0084,Kavya Women's Apparel I22,Fashion,Women's Apparel,140579.0,216.0,272,0.9918909674322132,C,0.7514
+P0313,Sarvam Outdoor & Cycling D47,Sports & Fitness,Outdoor & Cycling,138124.0,146.0,273,0.9920859696214277,C,0.7541
+P0242,Tara Snacks A79,Grocery & Gourmet,Snacks,137594.0,2950.0,274,0.9922802235615307,C,0.7569
+P0280,Mira Sweets & Gifting E55,Grocery & Gourmet,Sweets & Gifting,128099.0,623.0,275,0.9924610725482108,C,0.7597
+P0203,Vayu Makeup I28,Beauty & Personal Care,Makeup,119289.0,185.0,276,0.9926294836581497,C,0.7624
+P0155,Kavya Storage D42,Home & Kitchen,Storage,119143.0,331.0,277,0.9927976886466354,C,0.7652
+P0205,Orbit Makeup K24,Beauty & Personal Care,Makeup,115649.0,160.0,278,0.9929609608381479,C,0.768
+P0064,Trident Mobile Accessories M60,Electronics,Mobile Accessories,114126.0,97.0,279,0.9931220828723077,C,0.7707
+P0291,Trident Fitness Equipment G15,Sports & Fitness,Fitness Equipment,113587.0,83.0,280,0.9932824439512391,C,0.7735
+P0038,Ekam Headphones K38,Electronics,Headphones,113045.0,112.0,281,0.9934420398395696,C,0.7762
+P0230,Tara Grooming K43,Beauty & Personal Care,Grooming,110703.0,142.0,282,0.9935983293139015,C,0.779
+P0288,Orbit Fitness Equipment D21,Sports & Fitness,Fitness Equipment,110006.0,196.0,283,0.9937536347700622,C,0.7818
+P0301,Rudra Sportswear F54,Sports & Fitness,Sportswear,108279.0,141.0,284,0.9939065020635518,C,0.7845
+P0123,Kosmo Cookware G26,Home & Kitchen,Cookware,106679.0,141.0,285,0.994057110491799,C,0.7873
+P0202,Trident Makeup H92,Beauty & Personal Care,Makeup,104209.0,226.0,286,0.9942042317968282,C,0.7901
+P0256,Mira Beverages D88,Grocery & Gourmet,Beverages,102202.0,773.0,287,0.994348519637769,C,0.7928
+P0197,Trident Makeup C30,Beauty & Personal Care,Makeup,101292.0,682.0,288,0.9944915227491031,C,0.7956
+P0131,Mira Home Decor E49,Home & Kitchen,Home Decor,98289.0,189.0,289,0.9946302862527354,C,0.7983
+P0170,Ekam Small Appliances J83,Home & Kitchen,Small Appliances,97856.0,93.0,290,0.9947684384509615,C,0.8011
+P0238,Kosmo Staples G61,Grocery & Gourmet,Staples,97800.0,334.0,291,0.9949065115889041,C,0.8039
+P0126,Tara Cookware J34,Home & Kitchen,Cookware,97740.0,94.0,292,0.9950445000194001,C,0.8066
+P0236,Kavya Staples E36,Grocery & Gourmet,Staples,95532.0,479.0,293,0.9951793712158616,C,0.8094
+P0187,Indus Haircare E91,Beauty & Personal Care,Haircare,92685.0,267.0,294,0.9953102230439823,C,0.8122
+P0218,Ekam Fragrances M78,Beauty & Personal Care,Fragrances,91307.0,84.0,295,0.995439129424413,C,0.8149
+P0136,Saffron Home Decor J18,Home & Kitchen,Home Decor,89168.0,93.0,296,0.9955650159843729,C,0.8177
+P0198,Rudra Makeup D13,Beauty & Personal Care,Makeup,87705.0,426.0,297,0.9956888370944266,C,0.8204
+P0264,Kosmo Beverages L54,Grocery & Gourmet,Beverages,84137.0,195.0,298,0.9958076209349896,C,0.8232
+P0181,Ekam Skincare I62,Beauty & Personal Care,Skincare,81190.0,146.0,299,0.9959222442281345,C,0.826
+P0175,Vayu Skincare C32,Beauty & Personal Care,Skincare,81032.0,487.0,300,0.9960366444583365,C,0.8287
+P0147,Trident Furnishing G70,Home & Kitchen,Furnishing,79180.0,150.0,301,0.9961484300520206,C,0.8315
+P0192,Tara Haircare J18,Beauty & Personal Care,Haircare,77621.0,116.0,302,0.996258014663884,C,0.8343
+P0179,Sarvam Skincare G12,Beauty & Personal Care,Skincare,77201.0,207.0,303,0.9963670063236213,C,0.837
+P0186,Kosmo Haircare D77,Beauty & Personal Care,Haircare,75376.0,350.0,304,0.9964734214651914,C,0.8398
+P0087,Zenith Women's Apparel L76,Fashion,Women's Apparel,74462.0,168.0,305,0.9965785462299919,C,0.8425
+P0057,Zenith Mobile Accessories F81,Electronics,Mobile Accessories,73749.0,221.0,306,0.9966826643879686,C,0.8453
+P0157,Indus Storage F45,Home & Kitchen,Storage,72839.0,218.0,307,0.9967854978163387,C,0.8481
+P0063,Lotus Mobile Accessories L17,Electronics,Mobile Accessories,72678.0,128.0,308,0.9968881039463938,C,0.8508
+P0194,Kavya Haircare L25,Beauty & Personal Care,Haircare,71904.0,102.0,309,0.9969896173503879,C,0.8536
+P0229,Aarav Grooming J60,Beauty & Personal Care,Grooming,71615.0,168.0,310,0.9970907227468476,C,0.8564
+P0138,Zenith Home Decor L61,Home & Kitchen,Home Decor,70513.0,70.0,311,0.9971902723498717,C,0.8591
+P0134,Orbit Home Decor H69,Home & Kitchen,Home Decor,66261.0,127.0,312,0.9972838190185139,C,0.8619
+P0295,Indus Fitness Equipment K12,Sports & Fitness,Fitness Equipment,64867.0,58.0,313,0.9973753976508137,C,0.8646
+P0124,Mira Cookware H50,Home & Kitchen,Cookware,63680.0,105.0,314,0.9974653004874618,C,0.8674
+P0257,Lotus Beverages E37,Grocery & Gourmet,Beverages,61123.0,588.0,315,0.9975515933750945,C,0.8702
+P0241,Trident Staples J24,Grocery & Gourmet,Staples,60481.0,245.0,316,0.9976369798930484,C,0.8729
+P0193,Indus Haircare K53,Beauty & Personal Care,Haircare,59305.0,110.0,317,0.9977207061450494,C,0.8757
+P0217,Mira Fragrances L17,Beauty & Personal Care,Fragrances,58962.0,97.0,318,0.9978039481528138,C,0.8785
+P0216,Orbit Fragrances K32,Beauty & Personal Care,Fragrances,57468.0,119.0,319,0.9978850809451583,C,0.8812
+P0303,Trident Sportswear H44,Sports & Fitness,Sportswear,55465.0,103.0,320,0.9979633859205773,C,0.884
+P0248,Zenith Snacks G79,Grocery & Gourmet,Snacks,54269.0,358.0,321,0.9980400023942277,C,0.8867
+P0244,Orbit Snacks C41,Grocery & Gourmet,Snacks,54030.0,824.0,322,0.9981162814498825,C,0.8895
+P0180,Rudra Skincare H78,Beauty & Personal Care,Skincare,50484.0,160.0,323,0.9981875542954438,C,0.8923
+P0239,Vayu Staples H54,Grocery & Gourmet,Staples,50439.0,333.0,324,0.9982587636104202,C,0.895
+P0159,Aarav Storage H96,Home & Kitchen,Storage,49717.0,144.0,325,0.9983289536124559,C,0.8978
+P0228,Ekam Grooming I77,Beauty & Personal Care,Grooming,45665.0,188.0,326,0.9983934230382652,C,0.9006
+P0158,Indus Storage G20,Home & Kitchen,Storage,45070.0,181.0,327,0.9984570524485624,C,0.9033
+P0246,Kavya Snacks E69,Grocery & Gourmet,Snacks,43780.0,464.0,328,0.9985188606487579,C,0.9061
+P0261,Indus Beverages I43,Grocery & Gourmet,Beverages,43382.0,287.0,329,0.9985801069562245,C,0.9088
+P0306,Sarvam Sportswear K43,Sports & Fitness,Sportswear,43028.0,56.0,330,0.9986408534897562,C,0.9116
+P0308,Tara Sportswear M79,Sports & Fitness,Sportswear,42630.0,63.0,331,0.9987010381305588,C,0.9144
+P0260,Ekam Beverages H87,Grocery & Gourmet,Beverages,42312.0,407.0,332,0.9987607738218943,C,0.9171
+P0133,Lotus Home Decor G66,Home & Kitchen,Home Decor,42090.0,150.0,333,0.9988201960956776,C,0.9199
+P0060,Kavya Mobile Accessories I51,Electronics,Mobile Accessories,41713.0,152.0,334,0.9988790861243382,C,0.9227
+P0309,Indus Sportswear N86,Sports & Fitness,Sportswear,41501.0,66.0,335,0.9989376768533541,C,0.9254
+P0258,Kosmo Beverages F35,Grocery & Gourmet,Beverages,40905.0,480.0,336,0.9989954261550672,C,0.9282
+P0263,Ekam Beverages K22,Grocery & Gourmet,Beverages,40845.0,269.0,337,0.9990530907493337,C,0.9309
+P0215,Aarav Fragrances J67,Beauty & Personal Care,Fragrances,40664.0,115.0,338,0.9991104998094696,C,0.9337
+P0058,Lotus Mobile Accessories G60,Electronics,Mobile Accessories,39235.0,170.0,339,0.999165891420586,C,0.9365
+P0219,Kosmo Fragrances N23,Beauty & Personal Care,Fragrances,37315.0,80.0,340,0.9992185723934114,C,0.9392
+P0062,Zenith Mobile Accessories K19,Electronics,Mobile Accessories,36535.0,134.0,341,0.9992701521694312,C,0.942
+P0189,Kavya Haircare G58,Beauty & Personal Care,Haircare,36252.0,144.0,342,0.9993213324086612,C,0.9448
+P0265,Aarav Beverages M11,Grocery & Gourmet,Beverages,36108.0,273.0,343,0.9993723093500194,C,0.9475
+P0135,Kavya Home Decor I34,Home & Kitchen,Home Decor,34837.0,107.0,344,0.9994214919053006,C,0.9503
+P0160,Indus Storage I14,Home & Kitchen,Storage,33650.0,141.0,345,0.9994689986649302,C,0.953
+P0061,Kosmo Mobile Accessories J51,Electronics,Mobile Accessories,32678.0,137.0,346,0.9995151331639249,C,0.9558
+P0251,Sarvam Snacks J92,Grocery & Gourmet,Snacks,29748.0,242.0,347,0.9995571311159446,C,0.9586
+P0294,Lotus Fitness Equipment J91,Sports & Fitness,Fitness Equipment,29329.0,61.0,348,0.9995985375276287,C,0.9613
+P0231,Aarav Grooming L30,Beauty & Personal Care,Grooming,28192.0,125.0,349,0.9996383387332001,C,0.9641
+P0305,Kavya Sportswear J94,Sports & Fitness,Sportswear,27957.0,75.0,350,0.9996778081679389,C,0.9669
+P0307,Orbit Sportswear L22,Sports & Fitness,Sportswear,26734.0,55.0,351,0.9997155509825582,C,0.9696
+P0204,Mira Makeup J28,Beauty & Personal Care,Makeup,24627.0,140.0,352,0.9997503191540112,C,0.9724
+P0188,Zenith Haircare F45,Beauty & Personal Care,Haircare,24515.0,220.0,353,0.9997849292048974,C,0.9751
+P0065,Ekam Mobile Accessories N36,Electronics,Mobile Accessories,23003.0,91.0,354,0.9998174046281294,C,0.9779
+P0259,Rudra Beverages G34,Grocery & Gourmet,Beverages,22743.0,405.0,355,0.9998495129857595,C,0.9807
+P0190,Kosmo Haircare H93,Beauty & Personal Care,Haircare,18986.0,172.0,356,0.9998763172454423,C,0.9834
+P0240,Trident Staples I54,Grocery & Gourmet,Staples,17074.0,303.0,357,0.9999004221611605,C,0.9862
+P0252,Rudra Snacks K24,Grocery & Gourmet,Snacks,16791.0,225.0,358,0.9999241275400889,C,0.989
+P0250,Kosmo Snacks I24,Grocery & Gourmet,Snacks,16159.0,246.0,359,0.9999469406672464,C,0.9917
+P0249,Lotus Snacks H58,Grocery & Gourmet,Snacks,13980.0,300.0,360,0.9999666775023021,C,0.9945
+P0191,Lotus Haircare I84,Beauty & Personal Care,Haircare,12239.0,130.0,361,0.9999839564096158,C,0.9972
+P0247,Saffron Snacks F63,Grocery & Gourmet,Snacks,11364.0,412.0,362,1.0,C,1.0

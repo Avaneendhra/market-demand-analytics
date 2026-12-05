@@ -1,0 +1,201 @@
+product_id,product_name,category,sub_category,brand,list_price,unit_cost,launch_date
+P0001,Lotus Smartphones A13,Electronics,Smartphones,Zenith,35849.0,31983.05,2021-07-11
+P0002,Aarav Smartphones B79,Electronics,Smartphones,Saffron,43109.0,39519.32,2022-06-05
+P0003,Tara Smartphones C27,Electronics,Smartphones,Vayu,39409.0,32369.72,2022-08-29
+P0004,Rudra Smartphones D53,Electronics,Smartphones,Tara,16579.0,14460.48,2023-01-18
+P0005,Lotus Smartphones E17,Electronics,Smartphones,Kavya,23699.0,19629.83,2021-12-10
+P0006,Tara Smartphones F23,ELECTRONICS,Smartphones,Kavya,20429.0,18234.13,2021-08-24
+P0007,Lotus Smartphones G32,Electronics,Smartphones,Indus,8809.0,7654.48,2021-10-31
+P0008,Indus Smartphones H13,ELECTRONICS,Smartphones,Kosmo,14439.0,12838.14,2022-08-18
+P0009,Aarav Smartphones I94,Electronics,Smartphones,Lotus,13489.0,11393.74,2022-02-17
+P0010,Nimbus Smartphones J95,Electronics,Smartphones,Kosmo,14789.0,13053.75,2021-07-17
+P0011,Kavya Smartphones K93,Electronics,Smartphones,Trident,17189.0,14727.78,2021-10-12
+P0012,Indus Smartphones L38,ELECTRONICS,Smartphones,Ekam,41209.0,34158.18,2022-07-13
+P0013,Nimbus Smartphones M74,Electronics,Smartphones,Sarvam,14519.0,12945.21,2022-06-20
+P0014,Kosmo Smartphones N66,Electronics,Smartphones,Aarav,25729.0,22098.48,2022-07-16
+P0015,Kavya Laptops A91,Electronics,Laptops,Saffron,85629.0,73079.56,2021-10-27
+P0016,Kosmo Laptops B36,Electronics,Laptops,Kosmo,76149.0,68250.19,2022-12-21
+P0017,Ekam Laptops C31,ELECTRONICS,Laptops,Zenith,89549.0,77518.8,2022-10-12
+P0018,Orbit Laptops D40,Electronics,Laptops,Kosmo,40239.0,34734.52,2022-12-29
+P0019,Indus Laptops E63,Electronics,Laptops,Tara,70649.0,60200.7,2021-07-07
+P0020,Vayu Laptops F43,ELECTRONICS,Laptops,Sarvam,40599.0,35515.92,2022-04-06
+P0021,Trident Laptops G97,Electronics,Laptops,Saffron,42869.0,39183.8,2021-09-01
+P0022,Indus Laptops H66,Electronics,Laptops,Nimbus,81949.0,67374.02,2022-11-22
+P0023,Orbit Laptops I35,Electronics,Laptops,Saffron,71819.0,64992.33,2021-09-11
+P0024,Indus Laptops J90,Electronics,Laptops,Kosmo,45009.0,38687.44,2022-06-29
+P0025,Orbit Laptops K27,Electronics,Laptops,Rudra,59889.0,53291.01,2022-02-22
+P0026,Vayu Laptops L89,Electronics,Laptops,Orbit,84889.0,74334.59,2021-06-08
+P0027,Mira Laptops M57,Electronics,Laptops,Indus,42549.0,36724.6,2022-04-15
+P0028,Saffron Headphones A37,Electronics,Headphones,Nimbus,1449.0,1207.75,2021-12-21
+P0029,Aarav Headphones B14,Electronics,Headphones,Orbit,949.0,854.89,2021-07-24
+P0030,Indus Headphones C42,Electronics,Headphones,Lotus,1219.0,1109.03,2021-11-20
+P0031,Indus Headphones D93,Electronics,Headphones,Lotus,3299.0,2781.6,2022-12-04
+P0032,Lotus Headphones E59,Electronics,Headphones,Kavya,2179.0,1977.96,2021-09-05
+P0033,Mira Headphones F11,Electronics,Headphones,Kosmo,2829.0,2507.54,2022-07-05
+P0034,Indus Headphones G80,Electronics,Headphones,Indus,2549.0,2110.09,2022-12-06
+P0035,Ekam Headphones H98,Electronics,Headphones,Orbit,4369.0,3904.87,2022-06-19
+P0036,Kavya Headphones I72,Electronics,Headphones,Aarav,3229.0,2934.96,2021-10-22
+P0037,Ekam Headphones J80,Electronics,Headphones,Ekam,4849.0,4368.07,2022-11-08
+P0038,Ekam Headphones K38,Electronics,Headphones,Tara,1099.0,958.72,2021-06-29
+P0039,Rudra Headphones L52,Electronics,Headphones,Indus,1549.0,1289.33,2023-01-08
+P0040,Kavya Headphones M82,ELECTRONICS,Headphones,Sarvam,3049.0,2790.91,2022-06-26
+P0041,Indus Headphones N53,Electronics,Headphones,Indus,5669.0,4990.53,2021-10-16
+P0042,Nimbus Smartwatches A44,Electronics,Smartwatches,Orbit,3359.0,3084.41,2021-11-22
+P0043,Vayu Smartwatches B32,Electronics,Smartwatches,Kosmo,3409.0,2987.16,2022-07-22
+P0044,Nimbus Smartwatches C48,Electronics,Smartwatches,Nimbus,2619.0,2348.08,2022-07-12
+P0045,Rudra Smartwatches D85,Electronics,Smartwatches,Kavya,1859.0,1660.31,2022-10-20
+P0046,Nimbus Smartwatches E11,Electronics,Smartwatches,Sarvam,4399.0,4022.63,2022-10-02
+P0047,Trident Smartwatches F66,Electronics,Smartwatches,Vayu,10459.0,8804.76,2022-07-15
+P0048,Orbit Smartwatches G24,ELECTRONICS,Smartwatches,Kavya,4139.0,3462.28,2022-05-31
+P0049,Mira Smartwatches H92,ELECTRONICS,Smartwatches,Tara,3499.0,2928.25,2021-11-08
+P0050,Sarvam Smartwatches I54,Electronics,Smartwatches,Kavya,6089.0,5239.95,2023-01-08
+P0051,Zenith Smartwatches J45,Electronics,Smartwatches,Trident,9109.0,7482.69,2021-07-22
+P0052,Trident Mobile Accessories A56,Electronics,Mobile Accessories,Ekam,309.0,267.0,2022-09-22
+P0053,Vayu Mobile Accessories B84,ELECTRONICS,Mobile Accessories,Orbit,1739.0,1566.96,2022-05-06
+P0054,Aarav Mobile Accessories C55,Electronics,Mobile Accessories,Mira,959.0,808.21,2022-05-01
+P0055,Kavya Mobile Accessories D53,Electronics,Mobile Accessories,Kosmo,1919.0,1743.76,2021-12-05
+P0056,Mira Mobile Accessories E27,Electronics,Mobile Accessories,Tara,889.0,799.46,2021-12-29
+P0057,Zenith Mobile Accessories F81,Electronics,Mobile Accessories,Sarvam,359.0,310.73,2022-09-07
+P0058,Lotus Mobile Accessories G60,Electronics,Mobile Accessories,Orbit,249.0,216.79,2022-10-16
+P0059,Trident Mobile Accessories H59,ELECTRONICS,Mobile Accessories,Sarvam,1759.0,1569.77,2022-03-14
+P0060,Kavya Mobile Accessories I51,ELECTRONICS,Mobile Accessories,Zenith,299.0,254.42,2022-12-06
+P0061,Kosmo Mobile Accessories J51,Electronics,Mobile Accessories,Tara,259.0,231.07,2022-12-25
+P0062,Zenith Mobile Accessories K19,Electronics,Mobile Accessories,Mira,299.0,254.31,2022-01-31
+P0063,Lotus Mobile Accessories L17,Electronics,Mobile Accessories,Rudra,619.0,568.24,2021-12-10
+P0064,Trident Mobile Accessories M60,Electronics,Mobile Accessories,Rudra,1289.0,1058.38,2022-03-28
+P0065,Ekam Mobile Accessories N36,Electronics,Mobile Accessories,Zenith,269.0,229.58,2022-01-26
+P0066,Sarvam Men's Apparel A51,Fashion,Men's Apparel,Rudra,909.0,467.04,2021-07-20
+P0067,Trident Men's Apparel B19,Fashion,Men's Apparel,Mira,1669.0,899.98,2021-09-20
+P0068,Aarav Men's Apparel C86,Fashion,Men's Apparel,Rudra,1059.0,472.71,2022-06-19
+P0069,Lotus Men's Apparel D26,Fashion,Men's Apparel,Vayu,1069.0,554.83,2021-09-03
+P0070,Tara Men's Apparel E75,Fashion,Men's Apparel,Zenith,2979.0,1211.9,2021-09-04
+P0071,Aarav Men's Apparel F85,Fashion,Men's Apparel,Lotus,729.0,361.01,2022-08-07
+P0072,Lotus Men's Apparel G56,Fashion,Men's Apparel,Indus,2409.0,1029.65,2022-01-14
+P0073,Kavya Men's Apparel H11,Fashion,Men's Apparel,Tara,719.0,294.15,2022-06-14
+P0074,Aarav Men's Apparel I98,Fashion,Men's Apparel,Lotus,859.0,350.46,2022-11-23
+P0075,Sarvam Men's Apparel J22,Fashion,Men's Apparel,Trident,2399.0,1242.52,2022-08-25
+P0076,Trident Women's Apparel A85,Fashion,Women's Apparel,Ekam,649.0,274.28,2021-11-24
+P0077,Rudra Women's Apparel B39,Fashion,Women's Apparel,Zenith,2169.0,935.53,2022-03-19
+P0078,Lotus Women's Apparel C32,Fashion,Women's Apparel,Trident,639.0,326.42,2022-11-05
+P0079,Tara Women's Apparel D51,Fashion,Women's Apparel,Tara,669.0,359.04,2022-08-04
+P0080,Saffron Women's Apparel E40,Fashion,Women's Apparel,Zenith,3649.0,1604.47,2021-07-28
+P0081,Indus Women's Apparel F42,Fashion,Women's Apparel,Kavya,3459.0,1848.73,2022-06-20
+P0082,Orbit Women's Apparel G53,Fashion,Women's Apparel,Trident,529.0,254.94,2023-01-14
+P0083,Lotus Women's Apparel H86,Fashion,Women's Apparel,Aarav,2649.0,1239.69,2022-08-11
+P0084,Kavya Women's Apparel I22,Fashion,Women's Apparel,Aarav,759.0,334.44,2022-01-06
+P0085,Kavya Women's Apparel J17,FASHION,Women's Apparel,Trident,2029.0,996.97,2022-06-24
+P0086,Saffron Women's Apparel K27,Fashion,Women's Apparel,Aarav,1339.0,641.62,2022-07-16
+P0087,Zenith Women's Apparel L76,Fashion,Women's Apparel,Sarvam,509.0,223.09,2021-06-08
+P0088,Sarvam Women's Apparel M72,FASHION,Women's Apparel,Ekam,1339.0,635.33,2022-08-19
+P0089,Orbit Women's Apparel N42,Fashion,Women's Apparel,Aarav,3149.0,1346.44,2021-09-22
+P0090,Vayu Footwear A79,Fashion,Footwear,Indus,2089.0,1146.0,2022-10-12
+P0091,Indus Footwear B40,Fashion,Footwear,Vayu,2639.0,1125.62,2022-12-28
+P0092,Rudra Footwear C26,Fashion,Footwear,Ekam,1739.0,915.83,2022-09-13
+P0093,Ekam Footwear D53,FASHION,Footwear,Aarav,919.0,367.61,2022-10-08
+P0094,Lotus Footwear E35,Fashion,Footwear,Vayu,3949.0,1856.09,2022-09-30
+P0095,Tara Footwear F56,Fashion,Footwear,Ekam,619.0,301.58,2021-10-08
+P0096,Trident Footwear G51,Fashion,Footwear,Trident,1119.0,588.41,2022-11-17
+P0097,Kosmo Footwear H82,Fashion,Footwear,Kosmo,1889.0,883.56,2022-12-16
+P0098,Tara Footwear I16,Fashion,Footwear,Kavya,1079.0,457.45,2022-03-18
+P0099,Ekam Ethnic Wear A42,Fashion,Ethnic Wear,Orbit,1709.0,763.71,2022-03-24
+P0100,Zenith Ethnic Wear B15,Fashion,Ethnic Wear,Kosmo,2859.0,1544.46,2022-01-12
+P0101,Kavya Ethnic Wear C85,Fashion,Ethnic Wear,Trident,5199.0,2793.33,2022-02-10
+P0102,Rudra Ethnic Wear D60,Fashion,Ethnic Wear,Saffron,3109.0,1293.66,2022-04-08
+P0103,Vayu Ethnic Wear E94,Fashion,Ethnic Wear,Orbit,5599.0,2925.89,2022-04-29
+P0104,Lotus Ethnic Wear F62,Fashion,Ethnic Wear,Kavya,1769.0,834.48,2021-07-04
+P0105,Trident Ethnic Wear G18,Fashion,Ethnic Wear,Tara,2639.0,1441.17,2021-08-07
+P0106,Trident Ethnic Wear H93,FASHION,Ethnic Wear,Indus,6119.0,2643.08,2021-06-21
+P0107,Indus Ethnic Wear I50,Fashion,Ethnic Wear,Vayu,2729.0,1184.23,2022-07-17
+P0108,Kavya Winter Wear A45,Fashion,Winter Wear,Kavya,4379.0,1918.82,2021-12-11
+P0109,Kosmo Winter Wear B44,FASHION,Winter Wear,Ekam,4699.0,1959.54,2023-01-14
+P0110,Zenith Winter Wear C53,Fashion,Winter Wear,Nimbus,3319.0,1725.45,2022-06-08
+P0111,Rudra Winter Wear D51,Fashion,Winter Wear,Mira,3159.0,1657.95,2022-02-26
+P0112,Nimbus Winter Wear E92,Fashion,Winter Wear,Trident,2639.0,1203.0,2023-01-04
+P0113,Nimbus Winter Wear F25,Fashion,Winter Wear,Aarav,4229.0,1817.87,2022-10-31
+P0114,Indus Winter Wear G46,Fashion,Winter Wear,Sarvam,939.0,502.28,2022-01-29
+P0115,Lotus Winter Wear H79,FASHION,Winter Wear,Kavya,1159.0,544.32,2022-03-11
+P0116,Kavya Winter Wear I96,Fashion,Winter Wear,Rudra,1079.0,,2022-04-12
+P0117,Trident Cookware A61,Home & Kitchen,Cookware,Mira,1419.0,885.94,2022-09-11
+P0118,Saffron Cookware B53,Home & Kitchen,Cookware,Zenith,1219.0,826.84,2022-03-05
+P0119,Tara Cookware C92,Home & Kitchen,Cookware,Sarvam,3309.0,2114.04,2021-08-27
+P0120,Vayu Cookware D41,Home & Kitchen,Cookware,Rudra,2659.0,1529.2,2021-06-16
+P0121,Rudra Cookware E63,Home & Kitchen,Cookware,Kosmo,1139.0,690.05,2022-11-03
+P0122,Saffron Cookware F67,Home & Kitchen,Cookware,Tara,3329.0,2217.18,2022-02-19
+P0123,Kosmo Cookware G26,Home & Kitchen,Cookware,Orbit,839.0,,2021-06-16
+P0124,Mira Cookware H50,Home & Kitchen,Cookware,Nimbus,649.0,419.22,2022-09-14
+P0125,Trident Cookware I52,Home & Kitchen,Cookware,Vayu,2599.0,1705.17,2021-07-12
+P0126,Tara Cookware J34,Home & Kitchen,Cookware,Lotus,1129.0,750.65,2022-07-08
+P0127,Kavya Home Decor A39,Home & Kitchen,Home Decor,Nimbus,959.0,581.08,2021-10-20
+P0128,Tara Home Decor B21,Home & Kitchen,Home Decor,Nimbus,669.0,435.31,2021-08-04
+P0129,Indus Home Decor C70,Home & Kitchen,Home Decor,Tara,1139.0,768.61,2022-05-14
+P0130,Orbit Home Decor D75,Home & Kitchen,Home Decor,Ekam,1339.0,907.55,2021-07-17
+P0131,Mira Home Decor E49,Home & Kitchen,Home Decor,Vayu,569.0,317.04,2022-08-18
+P0132,Kavya Home Decor F39,Home & Kitchen,Home Decor,Kavya,2279.0,1352.2,2022-01-15
+P0133,Lotus Home Decor G66,HOME & KITCHEN,Home Decor,Tara,309.0,174.53,2021-10-12
+P0134,Orbit Home Decor H69,Home & Kitchen,Home Decor,Nimbus,579.0,355.37,2022-12-02
+P0135,Kavya Home Decor I34,HOME & KITCHEN,Home Decor,Vayu,359.0,202.94,2022-02-28
+P0136,Saffron Home Decor J18,Home & Kitchen,Home Decor,Aarav,1059.0,639.66,2022-01-04
+P0137,Mira Home Decor K28,Home & Kitchen,Home Decor,Saffron,2229.0,1379.7,2021-07-09
+P0138,Zenith Home Decor L61,Home & Kitchen,Home Decor,Orbit,1109.0,657.75,2022-08-31
+P0139,Sarvam Home Decor M74,Home & Kitchen,Home Decor,Trident,1969.0,1338.07,2021-06-23
+P0140,Indus Home Decor N74,Home & Kitchen,Home Decor,Indus,3089.0,1814.47,2021-08-04
+P0141,Vayu Furnishing A28,Home & Kitchen,Furnishing,Kosmo,769.0,488.17,2021-06-26
+P0142,Kosmo Furnishing B35,Home & Kitchen,Furnishing,Saffron,3459.0,2042.65,2022-08-31
+P0143,Aarav Furnishing C83,Home & Kitchen,Furnishing,Aarav,879.0,517.74,2022-02-27
+P0144,Lotus Furnishing D35,Home & Kitchen,Furnishing,Saffron,3489.0,2043.87,2022-01-01
+P0145,Kosmo Furnishing E34,Home & Kitchen,Furnishing,Rudra,969.0,558.13,2021-07-18
+P0146,Aarav Furnishing F80,Home & Kitchen,Furnishing,Rudra,1469.0,964.67,2021-12-27
+P0147,Trident Furnishing G70,HOME & KITCHEN,Furnishing,Trident,579.0,390.38,2022-01-21
+P0148,Lotus Furnishing H94,Home & Kitchen,Furnishing,Ekam,1949.0,1223.2,2022-10-06
+P0149,Kavya Furnishing I47,HOME & KITCHEN,Furnishing,Tara,2769.0,1525.26,2022-09-21
+P0150,Trident Furnishing J27,Home & Kitchen,Furnishing,Orbit,3079.0,2083.07,2021-08-14
+P0151,Zenith Furnishing K13,Home & Kitchen,Furnishing,Orbit,1869.0,1140.06,2022-09-09
+P0152,Trident Storage A14,HOME & KITCHEN,Storage,Ekam,459.0,,2021-12-14
+P0153,Indus Storage B86,Home & Kitchen,Storage,Indus,329.0,212.87,2022-05-20
+P0154,Tara Storage C65,Home & Kitchen,Storage,Rudra,679.0,392.02,2021-10-20
+P0155,Kavya Storage D42,Home & Kitchen,Storage,Sarvam,389.0,237.08,2022-06-25
+P0156,Zenith Storage E11,Home & Kitchen,Storage,Indus,1219.0,806.88,2022-02-23
+P0157,Indus Storage F45,Home & Kitchen,Storage,Indus,359.0,217.35,2022-11-08
+P0158,Indus Storage G20,HOME & KITCHEN,Storage,Vayu,269.0,149.83,2022-04-28
+P0159,Aarav Storage H96,Home & Kitchen,Storage,Kavya,379.0,236.53,2022-01-22
+P0160,Indus Storage I14,Home & Kitchen,Storage,Nimbus,259.0,142.7,2022-05-16
+P0161,Saffron Small Appliances A43,Home & Kitchen,Small Appliances,Mira,1649.0,1077.93,2021-06-30
+P0162,Mira Small Appliances B28,Home & Kitchen,Small Appliances,Kosmo,2899.0,1619.86,2022-04-02
+P0163,Zenith Small Appliances C97,Home & Kitchen,Small Appliances,Kavya,1299.0,,2022-11-20
+P0164,Lotus Small Appliances D89,Home & Kitchen,Small Appliances,Aarav,4289.0,2845.64,2022-03-28
+P0165,Indus Small Appliances E53,HOME & KITCHEN,Small Appliances,Zenith,2479.0,1467.03,2021-08-09
+P0166,Kavya Small Appliances F84,Home & Kitchen,Small Appliances,Orbit,5869.0,3267.31,2021-11-21
+P0167,Vayu Small Appliances G16,Home & Kitchen,Small Appliances,Trident,3539.0,2231.98,2022-07-20
+P0168,Aarav Small Appliances H10,Home & Kitchen,Small Appliances,Aarav,1939.0,1238.94,2021-11-13
+P0169,Ekam Small Appliances I25,Home & Kitchen,Small Appliances,Ekam,5009.0,3164.33,2021-07-31
+P0170,Ekam Small Appliances J83,Home & Kitchen,Small Appliances,Ekam,1149.0,690.16,2022-07-19
+P0171,Orbit Small Appliances K49,Home & Kitchen,Small Appliances,Kosmo,3249.0,2205.33,2021-08-09
+P0172,Saffron Small Appliances L31,Home & Kitchen,Small Appliances,Rudra,3629.0,,2022-08-18
+P0173,Trident Skincare A71,Beauty & Personal Care,Skincare,Aarav,1719.0,794.01,2021-07-10
+P0174,Rudra Skincare B24,BEAUTY & PERSONAL CARE,Skincare,Zenith,689.0,337.47,2022-12-28
+P0175,Vayu Skincare C32,Beauty & Personal Care,Skincare,Aarav,179.0,84.01,2021-08-05
+P0176,Tara Skincare D39,Beauty & Personal Care,Skincare,Sarvam,649.0,294.94,2022-01-03
+P0177,Zenith Skincare E55,Beauty & Personal Care,Skincare,Trident,1089.0,628.02,2022-02-20
+P0178,Tara Skincare F63,Beauty & Personal Care,Skincare,Vayu,1439.0,774.24,2021-07-16
+P0179,Sarvam Skincare G12,Beauty & Personal Care,Skincare,Indus,399.0,231.09,2022-01-27
+P0180,Rudra Skincare H78,Beauty & Personal Care,Skincare,Aarav,339.0,192.71,2022-06-29
+P0181,Ekam Skincare I62,Beauty & Personal Care,Skincare,Lotus,599.0,349.24,2022-03-25
+P0182,Tara Skincare J66,Beauty & Personal Care,Skincare,Zenith,1369.0,668.74,2022-06-22
+P0183,Trident Haircare A41,BEAUTY & PERSONAL CARE,Haircare,Ekam,229.0,121.28,2022-04-04
+P0184,Kosmo Haircare B95,Beauty & Personal Care,Haircare,Kosmo,409.0,214.29,2022-09-04
+P0185,Lotus Haircare C80,BEAUTY & PERSONAL CARE,Haircare,Indus,659.0,387.91,2022-03-16
+P0186,Kosmo Haircare D77,Beauty & Personal Care,Haircare,Lotus,229.0,118.61,2022-09-13
+P0187,Indus Haircare E91,Beauty & Personal Care,Haircare,Vayu,369.0,221.04,2022-06-07
+P0188,Zenith Haircare F45,Beauty & Personal Care,Haircare,Sarvam,119.0,68.23,2022-04-02
+P0189,Kavya Haircare G58,Beauty & Personal Care,Haircare,Ekam,269.0,,2022-07-05
+P0190,Kosmo Haircare H93,Beauty & Personal Care,Haircare,Nimbus,119.0,54.43,2022-07-31
+P0191,Lotus Haircare I84,Beauty & Personal Care,Haircare,Vayu,99.0,50.81,2021-08-05
+P0192,Tara Haircare J18,Beauty & Personal Care,Haircare,Mira,719.0,381.37,2022-09-15
+P0193,Indus Haircare K53,Beauty & Personal Care,Haircare,Rudra,569.0,261.74,2022-10-03
+P0194,Kavya Haircare L25,Beauty & Personal Care,Haircare,Orbit,759.0,405.01,2022-07-10
+P0195,Lotus Makeup A64,Beauty & Personal Care,Makeup,Trident,149.0,72.53,2022-09-01
+P0196,Lotus Makeup B12,Beauty & Personal Care,Makeup,Rudra,309.0,165.08,2022-12-25
+P0197,Trident Makeup C30,Beauty & Personal Care,Makeup,Indus,159.0,95.11,2021-08-25
+P0198,Rudra Makeup D13,Beauty & Personal Care,Makeup,Kavya,219.0,,2022-02-25
+P0199,Vayu Makeup E40,Beauty & Personal Care,Makeup,Sarvam,539.0,295.27,2022-10-20
+P0200,Mira Makeup F95,Beauty & Personal Care,Makeup,Kavya,619.0,322.22,2021-07-01

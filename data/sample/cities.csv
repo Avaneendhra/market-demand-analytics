@@ -1,0 +1,25 @@
+city,state,region,tier,lat,lon,has_store
+Mumbai,Maharashtra,West,1,19.08,72.88,True
+Delhi,Delhi,North,1,28.7,77.1,True
+Bengaluru,Karnataka,South,1,12.97,77.59,True
+Hyderabad,Telangana,South,1,17.39,78.49,True
+Chennai,Tamil Nadu,South,1,13.08,80.27,True
+Kolkata,West Bengal,East,1,22.57,88.36,True
+Pune,Maharashtra,West,1,18.52,73.86,True
+Ahmedabad,Gujarat,West,1,23.02,72.57,True
+Jaipur,Rajasthan,North,2,26.91,75.79,True
+Lucknow,Uttar Pradesh,North,2,26.85,80.95,True
+Chandigarh,Chandigarh,North,2,30.73,76.78,True
+Indore,Madhya Pradesh,Central,2,22.72,75.86,True
+Kochi,Kerala,South,2,9.93,76.27,True
+Coimbatore,Tamil Nadu,South,2,11.02,76.96,True
+Nagpur,Maharashtra,Central,2,21.15,79.09,True
+Surat,Gujarat,West,2,21.17,72.83,True
+Bhubaneswar,Odisha,East,2,20.3,85.82,True
+Dehradun,Uttarakhand,North,3,30.32,78.03,False
+Ranchi,Jharkhand,East,3,23.34,85.31,False
+Raipur,Chhattisgarh,Central,3,21.25,81.63,False
+Mysuru,Karnataka,South,3,12.3,76.64,False
+Varanasi,Uttar Pradesh,North,3,25.32,82.97,False
+Guwahati,Assam,East,3,26.14,91.74,False
+Udaipur,Rajasthan,North,3,24.59,73.71,False

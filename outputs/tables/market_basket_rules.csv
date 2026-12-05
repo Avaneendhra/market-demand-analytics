@@ -1,0 +1,991 @@
+antecedent,consequent,pair_orders,support,confidence,lift
+Fitness Equipment,Sportswear,1652,0.008,0.3223,9.5974
+Sportswear,Fitness Equipment,1652,0.008,0.2381,9.5974
+Storage,Cookware,2523,0.0122,0.2421,6.1764
+Cookware,Storage,2523,0.0122,0.3116,6.1764
+Haircare,Grooming,2737,0.0133,0.3288,6.1223
+Grooming,Haircare,2737,0.0133,0.2467,6.1223
+Skincare,Makeup,2636,0.0128,0.317,6.0242
+Makeup,Skincare,2636,0.0128,0.2425,6.0242
+Mobile Accessories,Smartphones,3244,0.0157,0.2762,5.7455
+Smartphones,Mobile Accessories,3244,0.0157,0.3267,5.7455
+Laptops,Headphones,3036,0.0147,0.3102,5.5287
+Headphones,Laptops,3036,0.0147,0.2619,5.5287
+Beverages,Snacks,3286,0.0159,0.2464,5.0302
+Snacks,Beverages,3286,0.0159,0.3248,5.0302
+Sweets & Gifting,Dry Fruits,4057,0.0196,0.334,4.6614
+Dry Fruits,Sweets & Gifting,4057,0.0196,0.2741,4.6614
+Ethnic Wear,Footwear,7340,0.0355,0.3429,2.974
+Footwear,Ethnic Wear,7340,0.0355,0.3082,2.974
+Air Conditioners,Air Coolers,101,0.0005,0.0244,1.362
+Air Coolers,Air Conditioners,101,0.0005,0.0273,1.362
+Air Conditioners,Refrigerators,70,0.0003,0.0169,0.7678
+Refrigerators,Air Conditioners,70,0.0003,0.0154,0.7678
+Outdoor & Cycling,Sportswear,133,0.0006,0.0252,0.75
+Sportswear,Outdoor & Cycling,133,0.0006,0.0192,0.75
+Storage,Small Appliances,293,0.0014,0.0281,0.7192
+Small Appliances,Storage,293,0.0014,0.0363,0.7192
+Outdoor & Cycling,Fragrances,153,0.0007,0.029,0.702
+Fragrances,Outdoor & Cycling,153,0.0007,0.0179,0.702
+Fragrances,Grooming,320,0.0015,0.0375,0.6988
+Grooming,Fragrances,320,0.0015,0.0288,0.6988
+Washing Machines,Refrigerators,63,0.0003,0.0154,0.6978
+Refrigerators,Washing Machines,63,0.0003,0.0138,0.6978
+Smartwatches,Mobile Accessories,351,0.0017,0.0396,0.6964
+Mobile Accessories,Smartwatches,351,0.0017,0.0299,0.6964
+Skincare,Haircare,233,0.0011,0.028,0.6954
+Haircare,Skincare,233,0.0011,0.028,0.6954
+Smartphones,Headphones,387,0.0019,0.039,0.6946
+Headphones,Smartphones,387,0.0019,0.0334,0.6946
+Headphones,Mobile Accessories,451,0.0022,0.0389,0.6843
+Mobile Accessories,Headphones,451,0.0022,0.0384,0.6843
+Air Conditioners,Sportswear,95,0.0005,0.023,0.6842
+Sportswear,Air Conditioners,95,0.0005,0.0137,0.6842
+Haircare,Fragrances,234,0.0011,0.0281,0.6811
+Fragrances,Haircare,234,0.0011,0.0274,0.6811
+Small Appliances,Home Decor,235,0.0011,0.0291,0.681
+Home Decor,Small Appliances,235,0.0011,0.0266,0.681
+Staples,Beverages,447,0.0022,0.0439,0.6793
+Beverages,Staples,447,0.0022,0.0335,0.6793
+Sportswear,Small Appliances,183,0.0009,0.0264,0.6748
+Small Appliances,Sportswear,183,0.0009,0.0227,0.6748
+Washing Machines,Home Decor,118,0.0006,0.0288,0.6745
+Home Decor,Washing Machines,118,0.0006,0.0134,0.6745
+Refrigerators,Furnishing,120,0.0006,0.0263,0.6734
+Furnishing,Refrigerators,120,0.0006,0.0149,0.6734
+Refrigerators,Air Coolers,55,0.0003,0.0121,0.6731
+Air Coolers,Refrigerators,55,0.0003,0.0148,0.6731
+Skincare,Grooming,300,0.0015,0.0361,0.6717
+Grooming,Skincare,300,0.0015,0.027,0.6717
+Fitness Equipment,Small Appliances,133,0.0006,0.026,0.6638
+Small Appliances,Fitness Equipment,133,0.0006,0.0165,0.6638
+Air Conditioners,Beverages,177,0.0009,0.0428,0.6632
+Beverages,Air Conditioners,177,0.0009,0.0133,0.6632
+Air Conditioners,Outdoor & Cycling,70,0.0003,0.0169,0.6624
+Outdoor & Cycling,Air Conditioners,70,0.0003,0.0133,0.6624
+Outdoor & Cycling,Headphones,196,0.0009,0.0371,0.6615
+Headphones,Outdoor & Cycling,196,0.0009,0.0169,0.6615
+Headphones,Smartwatches,328,0.0016,0.0283,0.6595
+Smartwatches,Headphones,328,0.0016,0.037,0.6595
+Refrigerators,Laptops,142,0.0007,0.0312,0.658
+Laptops,Refrigerators,142,0.0007,0.0145,0.658
+Smartwatches,Smartphones,279,0.0014,0.0315,0.6548
+Smartphones,Smartwatches,279,0.0014,0.0281,0.6548
+Makeup,Fragrances,292,0.0014,0.0269,0.6508
+Fragrances,Makeup,292,0.0014,0.0342,0.6508
+Furnishing,Fragrances,217,0.0011,0.0269,0.6506
+Fragrances,Furnishing,217,0.0011,0.0255,0.6506
+Haircare,Smartphones,260,0.0013,0.0312,0.6498
+Smartphones,Haircare,260,0.0013,0.0262,0.6498
+Outdoor & Cycling,Mobile Accessories,195,0.0009,0.0369,0.6495
+Mobile Accessories,Outdoor & Cycling,195,0.0009,0.0166,0.6495
+Men's Apparel,Women's Apparel,997,0.0048,0.0561,0.648
+Women's Apparel,Men's Apparel,997,0.0048,0.0558,0.648
+Laptops,Mobile Accessories,360,0.0017,0.0368,0.6469
+Mobile Accessories,Laptops,360,0.0017,0.0307,0.6469
+Refrigerators,Small Appliances,115,0.0006,0.0252,0.6458
+Small Appliances,Refrigerators,115,0.0006,0.0142,0.6458
+Smartwatches,Laptops,271,0.0013,0.0306,0.6453
+Laptops,Smartwatches,271,0.0013,0.0277,0.6453
+Outdoor & Cycling,Grooming,183,0.0009,0.0347,0.6453
+Grooming,Outdoor & Cycling,183,0.0009,0.0165,0.6453
+Refrigerators,Smartwatches,126,0.0006,0.0277,0.6446
+Smartwatches,Refrigerators,126,0.0006,0.0142,0.6446
+Furnishing,Cookware,204,0.001,0.0252,0.644
+Cookware,Furnishing,204,0.001,0.0252,0.644
+Beverages,Air Coolers,154,0.0007,0.0115,0.6438
+Air Coolers,Beverages,154,0.0007,0.0416,0.6438
+Winter Wear,Ethnic Wear,916,0.0044,0.0667,0.6433
+Ethnic Wear,Winter Wear,916,0.0044,0.0428,0.6433
+Mobile Accessories,Air Coolers,135,0.0007,0.0115,0.6408
+Air Coolers,Mobile Accessories,135,0.0007,0.0364,0.6408
+Outdoor & Cycling,Makeup,178,0.0009,0.0337,0.6406
+Makeup,Outdoor & Cycling,178,0.0009,0.0164,0.6406
+Laptops,Smartphones,300,0.0015,0.0307,0.6377
+Smartphones,Laptops,300,0.0015,0.0302,0.6377
+Skincare,Air Coolers,95,0.0005,0.0114,0.6369
+Air Coolers,Skincare,95,0.0005,0.0256,0.6369
+Sportswear,Fragrances,182,0.0009,0.0262,0.6356
+Fragrances,Sportswear,182,0.0009,0.0213,0.6356
+Air Coolers,Snacks,115,0.0006,0.031,0.6336
+Snacks,Air Coolers,115,0.0006,0.0114,0.6336
+Women's Apparel,Fitness Equipment,281,0.0014,0.0157,0.6335
+Fitness Equipment,Women's Apparel,281,0.0014,0.0548,0.6335
+Fitness Equipment,Outdoor & Cycling,83,0.0004,0.0162,0.6335
+Outdoor & Cycling,Fitness Equipment,83,0.0004,0.0157,0.6335
+Men's Apparel,Footwear,1298,0.0063,0.073,0.6333
+Footwear,Men's Apparel,1298,0.0063,0.0545,0.6333
+Haircare,Refrigerators,116,0.0006,0.0139,0.632
+Refrigerators,Haircare,116,0.0006,0.0255,0.632
+Winter Wear,Dry Fruits,621,0.003,0.0452,0.6308
+Dry Fruits,Winter Wear,621,0.003,0.042,0.6308
+Skincare,Staples,258,0.0012,0.031,0.6288
+Staples,Skincare,258,0.0012,0.0253,0.6288
+Furnishing,Home Decor,216,0.001,0.0267,0.6256
+Home Decor,Furnishing,216,0.001,0.0245,0.6256
+Beverages,Sweets & Gifting,490,0.0024,0.0367,0.6249
+Sweets & Gifting,Beverages,490,0.0024,0.0403,0.6249
+Skincare,Beverages,335,0.0016,0.0403,0.624
+Beverages,Skincare,335,0.0016,0.0251,0.624
+Air Coolers,Women's Apparel,200,0.001,0.054,0.6237
+Women's Apparel,Air Coolers,200,0.001,0.0112,0.6237
+Makeup,Snacks,332,0.0016,0.0305,0.6235
+Snacks,Makeup,332,0.0016,0.0328,0.6235
+Makeup,Grooming,364,0.0018,0.0335,0.6235
+Grooming,Makeup,364,0.0018,0.0328,0.6235
+Women's Apparel,Ethnic Wear,1154,0.0056,0.0646,0.6229
+Ethnic Wear,Women's Apparel,1154,0.0056,0.0539,0.6229
+Smartwatches,Air Coolers,99,0.0005,0.0112,0.6227
+Air Coolers,Smartwatches,99,0.0005,0.0267,0.6227
+Air Conditioners,Fragrances,106,0.0005,0.0256,0.6212
+Fragrances,Air Conditioners,106,0.0005,0.0124,0.6212
+Snacks,Dry Fruits,450,0.0022,0.0445,0.6207
+Dry Fruits,Snacks,450,0.0022,0.0304,0.6207
+Furnishing,Smartwatches,215,0.001,0.0266,0.6201
+Smartwatches,Furnishing,215,0.001,0.0243,0.6201
+Cookware,Air Coolers,90,0.0004,0.0111,0.6196
+Air Coolers,Cookware,90,0.0004,0.0243,0.6196
+Sweets & Gifting,Winter Wear,500,0.0024,0.0412,0.6189
+Winter Wear,Sweets & Gifting,500,0.0024,0.0364,0.6189
+Furnishing,Storage,252,0.0012,0.0312,0.6182
+Storage,Furnishing,252,0.0012,0.0242,0.6182
+Small Appliances,Cookware,195,0.0009,0.0241,0.616
+Cookware,Small Appliances,195,0.0009,0.0241,0.616
+Beverages,Refrigerators,181,0.0009,0.0136,0.6155
+Refrigerators,Beverages,181,0.0009,0.0397,0.6155
+Makeup,Staples,330,0.0016,0.0304,0.6153
+Staples,Makeup,330,0.0016,0.0324,0.6153
+Home Decor,Dry Fruits,389,0.0019,0.0441,0.6151
+Dry Fruits,Home Decor,389,0.0019,0.0263,0.6151
+Women's Apparel,Furnishing,430,0.0021,0.0241,0.6149
+Furnishing,Women's Apparel,430,0.0021,0.0532,0.6149
+Haircare,Headphones,287,0.0014,0.0345,0.6145
+Headphones,Haircare,287,0.0014,0.0248,0.6145
+Women's Apparel,Footwear,1265,0.0061,0.0708,0.6138
+Footwear,Women's Apparel,1265,0.0061,0.0531,0.6138
+Air Conditioners,Haircare,102,0.0005,0.0247,0.6123
+Haircare,Air Conditioners,102,0.0005,0.0123,0.6123
+Snacks,Sweets & Gifting,364,0.0018,0.036,0.6118
+Sweets & Gifting,Snacks,364,0.0018,0.03,0.6118
+Makeup,Sportswear,223,0.0011,0.0205,0.6109
+Sportswear,Makeup,223,0.0011,0.0321,0.6109
+Air Coolers,Sportswear,76,0.0004,0.0205,0.6107
+Sportswear,Air Coolers,76,0.0004,0.011,0.6107
+Washing Machines,Air Conditioners,50,0.0002,0.0122,0.6102
+Air Conditioners,Washing Machines,50,0.0002,0.0121,0.6102
+Air Coolers,Storage,114,0.0006,0.0308,0.6099
+Storage,Air Coolers,114,0.0006,0.0109,0.6099
+Cookware,Home Decor,211,0.001,0.0261,0.6098
+Home Decor,Cookware,211,0.001,0.0239,0.6098
+Washing Machines,Fragrances,103,0.0005,0.0252,0.6095
+Fragrances,Washing Machines,103,0.0005,0.0121,0.6095
+Washing Machines,Smartwatches,107,0.0005,0.0261,0.6091
+Smartwatches,Washing Machines,107,0.0005,0.0121,0.6091
+Refrigerators,Grooming,149,0.0007,0.0327,0.609
+Grooming,Refrigerators,149,0.0007,0.0134,0.609
+Snacks,Staples,304,0.0015,0.03,0.6089
+Staples,Snacks,304,0.0015,0.0298,0.6089
+Men's Apparel,Ethnic Wear,1121,0.0054,0.0631,0.6084
+Ethnic Wear,Men's Apparel,1121,0.0054,0.0524,0.6084
+Washing Machines,Makeup,131,0.0006,0.032,0.6081
+Makeup,Washing Machines,131,0.0006,0.0121,0.6081
+Sportswear,Furnishing,165,0.0008,0.0238,0.608
+Furnishing,Sportswear,165,0.0008,0.0204,0.608
+Snacks,Headphones,345,0.0017,0.0341,0.6076
+Headphones,Snacks,345,0.0017,0.0298,0.6076
+Washing Machines,Winter Wear,165,0.0008,0.0403,0.6059
+Winter Wear,Washing Machines,165,0.0008,0.012,0.6059
+Washing Machines,Furnishing,97,0.0005,0.0237,0.6056
+Furnishing,Washing Machines,97,0.0005,0.012,0.6056
+Haircare,Small Appliances,197,0.001,0.0237,0.6054
+Small Appliances,Haircare,197,0.001,0.0244,0.6054
+Haircare,Sportswear,169,0.0008,0.0203,0.6046
+Sportswear,Haircare,169,0.0008,0.0244,0.6046
+Skincare,Dry Fruits,360,0.0017,0.0433,0.6042
+Dry Fruits,Skincare,360,0.0017,0.0243,0.6042
+Sportswear,Headphones,235,0.0011,0.0339,0.6037
+Headphones,Sportswear,235,0.0011,0.0203,0.6037
+Skincare,Fragrances,207,0.001,0.0249,0.6031
+Fragrances,Skincare,207,0.001,0.0243,0.6031
+Skincare,Men's Apparel,431,0.0021,0.0518,0.6022
+Men's Apparel,Skincare,431,0.0021,0.0242,0.6022
+Skincare,Outdoor & Cycling,128,0.0006,0.0154,0.6022
+Outdoor & Cycling,Skincare,128,0.0006,0.0242,0.6022
+Headphones,Ethnic Wear,723,0.0035,0.0624,0.6019
+Ethnic Wear,Headphones,723,0.0035,0.0338,0.6019
+Grooming,Home Decor,285,0.0014,0.0257,0.6012
+Home Decor,Grooming,285,0.0014,0.0323,0.6012
+Staples,Dry Fruits,439,0.0021,0.0431,0.6011
+Dry Fruits,Staples,439,0.0021,0.0297,0.6011
+Washing Machines,Fitness Equipment,61,0.0003,0.0149,0.6005
+Fitness Equipment,Washing Machines,61,0.0003,0.0119,0.6005
+Haircare,Makeup,263,0.0013,0.0316,0.6005
+Makeup,Haircare,263,0.0013,0.0242,0.6005
+Outdoor & Cycling,Smartwatches,136,0.0007,0.0258,0.6003
+Smartwatches,Outdoor & Cycling,136,0.0007,0.0153,0.6003
+Storage,Home Decor,267,0.0013,0.0256,0.5996
+Home Decor,Storage,267,0.0013,0.0303,0.5996
+Outdoor & Cycling,Laptops,150,0.0007,0.0284,0.5996
+Laptops,Outdoor & Cycling,150,0.0007,0.0153,0.5996
+Washing Machines,Staples,121,0.0006,0.0296,0.5989
+Staples,Washing Machines,121,0.0006,0.0119,0.5989
+Outdoor & Cycling,Men's Apparel,272,0.0013,0.0515,0.5985
+Men's Apparel,Outdoor & Cycling,272,0.0013,0.0153,0.5985
+Fitness Equipment,Air Coolers,55,0.0003,0.0107,0.5983
+Air Coolers,Fitness Equipment,55,0.0003,0.0148,0.5983
+Home Decor,Laptops,250,0.0012,0.0283,0.5978
+Laptops,Home Decor,250,0.0012,0.0255,0.5978
+Washing Machines,Footwear,282,0.0014,0.0689,0.5974
+Footwear,Washing Machines,282,0.0014,0.0118,0.5974
+Air Conditioners,Laptops,117,0.0006,0.0283,0.5973
+Laptops,Air Conditioners,117,0.0006,0.012,0.5973
+Fitness Equipment,Sweets & Gifting,180,0.0009,0.0351,0.5972
+Sweets & Gifting,Fitness Equipment,180,0.0009,0.0148,0.5972
+Fitness Equipment,Laptops,145,0.0007,0.0283,0.5971
+Laptops,Fitness Equipment,145,0.0007,0.0148,0.5971
+Fitness Equipment,Mobile Accessories,174,0.0008,0.034,0.5971
+Mobile Accessories,Fitness Equipment,174,0.0008,0.0148,0.5971
+Men's Apparel,Home Decor,453,0.0022,0.0255,0.5963
+Home Decor,Men's Apparel,453,0.0022,0.0513,0.5963
+Men's Apparel,Air Coolers,190,0.0009,0.0107,0.5958
+Air Coolers,Men's Apparel,190,0.0009,0.0513,0.5958
+Snacks,Storage,304,0.0015,0.03,0.5956
+Storage,Snacks,304,0.0015,0.0292,0.5956
+Small Appliances,Furnishing,188,0.0009,0.0233,0.5951
+Furnishing,Small Appliances,188,0.0009,0.0233,0.5951
+Air Coolers,Makeup,116,0.0006,0.0313,0.595
+Makeup,Air Coolers,116,0.0006,0.0107,0.595
+Small Appliances,Grooming,258,0.0012,0.032,0.5948
+Grooming,Small Appliances,258,0.0012,0.0233,0.5948
+Cookware,Headphones,270,0.0013,0.0333,0.5942
+Headphones,Cookware,270,0.0013,0.0233,0.5942
+Makeup,Beverages,417,0.002,0.0384,0.5942
+Beverages,Makeup,417,0.002,0.0313,0.5942
+Sportswear,Smartphones,198,0.001,0.0285,0.5937
+Smartphones,Sportswear,198,0.001,0.0199,0.5937
+Refrigerators,Cookware,106,0.0005,0.0233,0.5936
+Cookware,Refrigerators,106,0.0005,0.0131,0.5936
+Air Conditioners,Makeup,129,0.0006,0.0312,0.593
+Makeup,Air Conditioners,129,0.0006,0.0119,0.593
+Washing Machines,Laptops,115,0.0006,0.0281,0.5929
+Laptops,Washing Machines,115,0.0006,0.0118,0.5929
+Haircare,Furnishing,193,0.0009,0.0232,0.5928
+Furnishing,Haircare,193,0.0009,0.0239,0.5928
+Grooming,Smartphones,316,0.0015,0.0285,0.5925
+Smartphones,Grooming,316,0.0015,0.0318,0.5925
+Beverages,Dry Fruits,566,0.0027,0.0424,0.5923
+Dry Fruits,Beverages,566,0.0027,0.0382,0.5923
+Outdoor & Cycling,Dry Fruits,224,0.0011,0.0424,0.5921
+Dry Fruits,Outdoor & Cycling,224,0.0011,0.0151,0.5921
+Furnishing,Staples,236,0.0011,0.0292,0.5919
+Staples,Furnishing,236,0.0011,0.0232,0.5919
+Smartphones,Ethnic Wear,609,0.0029,0.0613,0.5918
+Ethnic Wear,Smartphones,609,0.0029,0.0284,0.5918
+Smartwatches,Men's Apparel,451,0.0022,0.0509,0.5912
+Men's Apparel,Smartwatches,451,0.0022,0.0254,0.5912
+Smartphones,Sweets & Gifting,345,0.0017,0.0347,0.5909
+Sweets & Gifting,Smartphones,345,0.0017,0.0284,0.5909
+Fitness Equipment,Fragrances,125,0.0006,0.0244,0.5909
+Fragrances,Fitness Equipment,125,0.0006,0.0147,0.5909
+Fragrances,Sweets & Gifting,296,0.0014,0.0347,0.5904
+Sweets & Gifting,Fragrances,296,0.0014,0.0244,0.5904
+Mobile Accessories,Staples,342,0.0017,0.0291,0.5901
+Staples,Mobile Accessories,342,0.0017,0.0336,0.5901
+Smartwatches,Cookware,205,0.001,0.0231,0.59
+Cookware,Smartwatches,205,0.001,0.0253,0.59
+Cookware,Ethnic Wear,495,0.0024,0.0611,0.5898
+Ethnic Wear,Cookware,495,0.0024,0.0231,0.5898
+Outdoor & Cycling,Storage,157,0.0008,0.0297,0.5894
+Storage,Outdoor & Cycling,157,0.0008,0.0151,0.5894
+Mobile Accessories,Sweets & Gifting,407,0.002,0.0347,0.5893
+Sweets & Gifting,Mobile Accessories,407,0.002,0.0335,0.5893
+Washing Machines,Sportswear,81,0.0004,0.0198,0.5891
+Sportswear,Washing Machines,81,0.0004,0.0117,0.5891
+Small Appliances,Makeup,250,0.0012,0.031,0.5883
+Makeup,Small Appliances,250,0.0012,0.023,0.5883
+Skincare,Home Decor,209,0.001,0.0251,0.5882
+Home Decor,Skincare,209,0.001,0.0237,0.5882
+Fragrances,Women's Apparel,434,0.0021,0.0509,0.5882
+Women's Apparel,Fragrances,434,0.0021,0.0243,0.5882
+Fitness Equipment,Headphones,169,0.0008,0.033,0.5876
+Headphones,Fitness Equipment,169,0.0008,0.0146,0.5876
+Outdoor & Cycling,Haircare,125,0.0006,0.0237,0.5875
+Haircare,Outdoor & Cycling,125,0.0006,0.015,0.5875
+Haircare,Mobile Accessories,278,0.0013,0.0334,0.5874
+Mobile Accessories,Haircare,278,0.0013,0.0237,0.5874
+Sportswear,Staples,201,0.001,0.029,0.5872
+Staples,Sportswear,201,0.001,0.0197,0.5872
+Headphones,Dry Fruits,487,0.0024,0.042,0.5864
+Dry Fruits,Headphones,487,0.0024,0.0329,0.5864
+Fitness Equipment,Makeup,158,0.0008,0.0308,0.5858
+Makeup,Fitness Equipment,158,0.0008,0.0145,0.5858
+Refrigerators,Home Decor,114,0.0006,0.025,0.5857
+Home Decor,Refrigerators,114,0.0006,0.0129,0.5857
+Haircare,Dry Fruits,349,0.0017,0.0419,0.5852
+Dry Fruits,Haircare,349,0.0017,0.0236,0.5852
+Small Appliances,Smartphones,227,0.0011,0.0281,0.5848
+Smartphones,Small Appliances,227,0.0011,0.0229,0.5848
+Fitness Equipment,Storage,151,0.0007,0.0295,0.584
+Storage,Fitness Equipment,151,0.0007,0.0145,0.584
+Home Decor,Sweets & Gifting,303,0.0015,0.0343,0.5838
+Sweets & Gifting,Home Decor,303,0.0015,0.0249,0.5838
+Winter Wear,Mobile Accessories,456,0.0022,0.0332,0.5837
+Mobile Accessories,Winter Wear,456,0.0022,0.0388,0.5837
+Sportswear,Skincare,163,0.0008,0.0235,0.5837
+Skincare,Sportswear,163,0.0008,0.0196,0.5837
+Furnishing,Snacks,231,0.0011,0.0286,0.5836
+Snacks,Furnishing,231,0.0011,0.0228,0.5836
+Storage,Women's Apparel,526,0.0025,0.0505,0.5833
+Women's Apparel,Storage,526,0.0025,0.0294,0.5833
+Fitness Equipment,Beverages,193,0.0009,0.0377,0.5833
+Beverages,Fitness Equipment,193,0.0009,0.0145,0.5833
+Makeup,Dry Fruits,454,0.0022,0.0418,0.5829
+Dry Fruits,Makeup,454,0.0022,0.0307,0.5829
+Fitness Equipment,Dry Fruits,214,0.001,0.0418,0.5827
+Dry Fruits,Fitness Equipment,214,0.001,0.0145,0.5827
+Furnishing,Laptops,223,0.0011,0.0276,0.5825
+Laptops,Furnishing,223,0.0011,0.0228,0.5825
+Haircare,Cookware,190,0.0009,0.0228,0.5823
+Cookware,Haircare,190,0.0009,0.0235,0.5823
+Outdoor & Cycling,Women's Apparel,266,0.0013,0.0504,0.5821
+Women's Apparel,Outdoor & Cycling,266,0.0013,0.0149,0.5821
+Washing Machines,Ethnic Wear,247,0.0012,0.0603,0.5821
+Ethnic Wear,Washing Machines,247,0.0012,0.0115,0.5821
+Smartphones,Dry Fruits,414,0.002,0.0417,0.5819
+Dry Fruits,Smartphones,414,0.002,0.028,0.5819
+Smartwatches,Grooming,277,0.0013,0.0313,0.5819
+Grooming,Smartwatches,277,0.0013,0.025,0.5819
+Outdoor & Cycling,Small Appliances,120,0.0006,0.0227,0.5813
+Small Appliances,Outdoor & Cycling,120,0.0006,0.0149,0.5813
+Air Conditioners,Grooming,129,0.0006,0.0312,0.581
+Grooming,Air Conditioners,129,0.0006,0.0116,0.581
+Fitness Equipment,Winter Wear,198,0.001,0.0386,0.5808
+Winter Wear,Fitness Equipment,198,0.001,0.0144,0.5808
+Storage,Sportswear,203,0.001,0.0195,0.58
+Sportswear,Storage,203,0.001,0.0293,0.58
+Outdoor & Cycling,Snacks,150,0.0007,0.0284,0.5799
+Snacks,Outdoor & Cycling,150,0.0007,0.0148,0.5799
+Cookware,Sweets & Gifting,276,0.0013,0.0341,0.5796
+Sweets & Gifting,Cookware,276,0.0013,0.0227,0.5796
+Washing Machines,Cookware,93,0.0005,0.0227,0.5795
+Cookware,Washing Machines,93,0.0005,0.0115,0.5795
+Furnishing,Sweets & Gifting,275,0.0013,0.034,0.5788
+Sweets & Gifting,Furnishing,275,0.0013,0.0226,0.5788
+Smartwatches,Dry Fruits,367,0.0018,0.0414,0.5779
+Dry Fruits,Smartwatches,367,0.0018,0.0248,0.5779
+Grooming,Dry Fruits,459,0.0022,0.0414,0.5774
+Dry Fruits,Grooming,459,0.0022,0.031,0.5774
+Haircare,Staples,237,0.0011,0.0285,0.5771
+Staples,Haircare,237,0.0011,0.0233,0.5771
+Sportswear,Grooming,215,0.001,0.031,0.577
+Grooming,Sportswear,215,0.001,0.0194,0.577
+Skincare,Air Conditioners,96,0.0005,0.0115,0.5768
+Air Conditioners,Skincare,96,0.0005,0.0232,0.5768
+Fitness Equipment,Haircare,119,0.0006,0.0232,0.5762
+Haircare,Fitness Equipment,119,0.0006,0.0143,0.5762
+Fitness Equipment,Ethnic Wear,306,0.0015,0.0597,0.5761
+Ethnic Wear,Fitness Equipment,306,0.0015,0.0143,0.5761
+Makeup,Refrigerators,138,0.0007,0.0127,0.5757
+Refrigerators,Makeup,138,0.0007,0.0303,0.5757
+Storage,Staples,296,0.0014,0.0284,0.5757
+Staples,Storage,296,0.0014,0.029,0.5757
+Furnishing,Headphones,261,0.0013,0.0323,0.5756
+Headphones,Furnishing,261,0.0013,0.0225,0.5756
+Staples,Sweets & Gifting,345,0.0017,0.0339,0.5756
+Sweets & Gifting,Staples,345,0.0017,0.0284,0.5756
+Refrigerators,Headphones,147,0.0007,0.0323,0.5751
+Headphones,Refrigerators,147,0.0007,0.0127,0.5751
+Skincare,Snacks,234,0.0011,0.0281,0.5745
+Snacks,Skincare,234,0.0011,0.0231,0.5745
+Winter Wear,Men's Apparel,679,0.0033,0.0494,0.5742
+Men's Apparel,Winter Wear,679,0.0033,0.0382,0.5742
+Furnishing,Smartphones,223,0.0011,0.0276,0.5741
+Smartphones,Furnishing,223,0.0011,0.0225,0.5741
+Laptops,Staples,277,0.0013,0.0283,0.5736
+Staples,Laptops,277,0.0013,0.0272,0.5736
+Fitness Equipment,Snacks,144,0.0007,0.0281,0.5736
+Snacks,Fitness Equipment,144,0.0007,0.0142,0.5736
+Beverages,Headphones,429,0.0021,0.0322,0.5733
+Headphones,Beverages,429,0.0021,0.037,0.5733
+Washing Machines,Outdoor & Cycling,60,0.0003,0.0147,0.5733
+Outdoor & Cycling,Washing Machines,60,0.0003,0.0114,0.5733
+Furnishing,Footwear,534,0.0026,0.0661,0.5732
+Footwear,Furnishing,534,0.0026,0.0224,0.5732
+Beverages,Furnishing,299,0.0014,0.0224,0.5732
+Furnishing,Beverages,299,0.0014,0.037,0.5732
+Women's Apparel,Air Conditioners,205,0.001,0.0115,0.573
+Air Conditioners,Women's Apparel,205,0.001,0.0496,0.573
+Storage,Winter Wear,397,0.0019,0.0381,0.5728
+Winter Wear,Storage,397,0.0019,0.0289,0.5728
+Haircare,Winter Wear,317,0.0015,0.0381,0.5726
+Winter Wear,Haircare,317,0.0015,0.0231,0.5726
+Ethnic Wear,Mobile Accessories,697,0.0034,0.0326,0.5726
+Mobile Accessories,Ethnic Wear,697,0.0034,0.0593,0.5726
+Women's Apparel,Headphones,574,0.0028,0.0321,0.5723
+Headphones,Women's Apparel,574,0.0028,0.0495,0.5723
+Laptops,Sportswear,188,0.0009,0.0192,0.572
+Sportswear,Laptops,188,0.0009,0.0271,0.572
+Staples,Women's Apparel,504,0.0024,0.0495,0.5714
+Women's Apparel,Staples,504,0.0024,0.0282,0.5714
+Grooming,Ethnic Wear,657,0.0032,0.0592,0.5714
+Ethnic Wear,Grooming,657,0.0032,0.0307,0.5714
+Ethnic Wear,Sweets & Gifting,719,0.0035,0.0336,0.5711
+Sweets & Gifting,Ethnic Wear,719,0.0035,0.0592,0.5711
+Sportswear,Mobile Accessories,225,0.0011,0.0324,0.5704
+Mobile Accessories,Sportswear,225,0.0011,0.0192,0.5704
+Laptops,Sweets & Gifting,328,0.0016,0.0335,0.57
+Sweets & Gifting,Laptops,328,0.0016,0.027,0.57
+Cookware,Footwear,532,0.0026,0.0657,0.5699
+Footwear,Cookware,532,0.0026,0.0223,0.5699
+Fitness Equipment,Staples,144,0.0007,0.0281,0.5694
+Staples,Fitness Equipment,144,0.0007,0.0141,0.5694
+Refrigerators,Footwear,299,0.0014,0.0656,0.5693
+Footwear,Refrigerators,299,0.0014,0.0126,0.5693
+Smartwatches,Staples,249,0.0012,0.0281,0.5693
+Staples,Smartwatches,249,0.0012,0.0244,0.5693
+Storage,Beverages,383,0.0019,0.0368,0.5693
+Beverages,Storage,383,0.0019,0.0287,0.5693
+Haircare,Storage,239,0.0012,0.0287,0.5692
+Storage,Haircare,239,0.0012,0.0229,0.5692
+Beverages,Outdoor & Cycling,194,0.0009,0.0145,0.5691
+Outdoor & Cycling,Beverages,194,0.0009,0.0367,0.5691
+Winter Wear,Footwear,901,0.0044,0.0656,0.5688
+Footwear,Winter Wear,901,0.0044,0.0378,0.5688
+Grooming,Headphones,354,0.0017,0.0319,0.5686
+Headphones,Grooming,354,0.0017,0.0305,0.5686
+Women's Apparel,Refrigerators,224,0.0011,0.0125,0.5682
+Refrigerators,Women's Apparel,224,0.0011,0.0492,0.5682
+Makeup,Mobile Accessories,351,0.0017,0.0323,0.5679
+Mobile Accessories,Makeup,351,0.0017,0.0299,0.5679
+Skincare,Storage,238,0.0012,0.0286,0.5674
+Storage,Skincare,238,0.0012,0.0228,0.5674
+Small Appliances,Laptops,217,0.0011,0.0269,0.5672
+Laptops,Small Appliances,217,0.0011,0.0222,0.5672
+Winter Wear,Women's Apparel,674,0.0033,0.0491,0.5668
+Women's Apparel,Winter Wear,674,0.0033,0.0377,0.5668
+Refrigerators,Smartphones,124,0.0006,0.0272,0.5663
+Smartphones,Refrigerators,124,0.0006,0.0125,0.5663
+Sportswear,Cookware,154,0.0007,0.0222,0.5663
+Cookware,Sportswear,154,0.0007,0.019,0.5663
+Skincare,Women's Apparel,407,0.002,0.0489,0.5656
+Women's Apparel,Skincare,407,0.002,0.0228,0.5656
+Sportswear,Dry Fruits,281,0.0014,0.0405,0.5653
+Dry Fruits,Sportswear,281,0.0014,0.019,0.5653
+Storage,Footwear,679,0.0033,0.0652,0.5652
+Footwear,Storage,679,0.0033,0.0285,0.5652
+Fragrances,Storage,243,0.0012,0.0285,0.5649
+Storage,Fragrances,243,0.0012,0.0233,0.5649
+Headphones,Air Conditioners,131,0.0006,0.0113,0.5647
+Air Conditioners,Headphones,131,0.0006,0.0317,0.5647
+Fitness Equipment,Men's Apparel,249,0.0012,0.0486,0.5645
+Men's Apparel,Fitness Equipment,249,0.0012,0.014,0.5645
+Beverages,Smartwatches,323,0.0016,0.0242,0.5645
+Smartwatches,Beverages,323,0.0016,0.0364,0.5645
+Staples,Grooming,309,0.0015,0.0303,0.5644
+Grooming,Staples,309,0.0015,0.0279,0.5644
+Smartphones,Men's Apparel,482,0.0023,0.0485,0.564
+Men's Apparel,Smartphones,482,0.0023,0.0271,0.564
+Fitness Equipment,Furnishing,113,0.0005,0.022,0.5636
+Furnishing,Fitness Equipment,113,0.0005,0.014,0.5636
+Smartwatches,Storage,252,0.0012,0.0284,0.5636
+Storage,Smartwatches,252,0.0012,0.0242,0.5636
+Beverages,Laptops,356,0.0017,0.0267,0.5635
+Laptops,Beverages,356,0.0017,0.0364,0.5635
+Fragrances,Smartwatches,206,0.001,0.0242,0.5631
+Smartwatches,Fragrances,206,0.001,0.0232,0.5631
+Men's Apparel,Small Appliances,391,0.0019,0.022,0.5626
+Small Appliances,Men's Apparel,391,0.0019,0.0484,0.5626
+Staples,Home Decor,245,0.0012,0.024,0.5625
+Home Decor,Staples,245,0.0012,0.0278,0.5625
+Cookware,Fragrances,188,0.0009,0.0232,0.5625
+Fragrances,Cookware,188,0.0009,0.0221,0.5625
+Beverages,Women's Apparel,649,0.0031,0.0487,0.5624
+Women's Apparel,Beverages,649,0.0031,0.0363,0.5624
+Small Appliances,Dry Fruits,325,0.0016,0.0402,0.5617
+Dry Fruits,Small Appliances,325,0.0016,0.022,0.5617
+Washing Machines,Women's Apparel,199,0.001,0.0486,0.5617
+Women's Apparel,Washing Machines,199,0.001,0.0111,0.5617
+Sweets & Gifting,Sportswear,229,0.0011,0.0189,0.5614
+Sportswear,Sweets & Gifting,229,0.0011,0.033,0.5614
+Laptops,Snacks,269,0.0013,0.0275,0.5611
+Snacks,Laptops,269,0.0013,0.0266,0.5611
+Cookware,Grooming,244,0.0012,0.0301,0.561
+Grooming,Cookware,244,0.0012,0.022,0.561
+Dry Fruits,Ethnic Wear,860,0.0042,0.0581,0.5606
+Ethnic Wear,Dry Fruits,860,0.0042,0.0402,0.5606
+Cookware,Mobile Accessories,258,0.0012,0.0319,0.5603
+Mobile Accessories,Cookware,258,0.0012,0.022,0.5603
+Fitness Equipment,Smartphones,138,0.0007,0.0269,0.5601
+Smartphones,Fitness Equipment,138,0.0007,0.0139,0.5601
+Small Appliances,Smartwatches,194,0.0009,0.024,0.5599
+Smartwatches,Small Appliances,194,0.0009,0.0219,0.5599
+Smartwatches,Makeup,261,0.0013,0.0294,0.5596
+Makeup,Smartwatches,261,0.0013,0.024,0.5596
+Snacks,Men's Apparel,487,0.0024,0.0481,0.5592
+Men's Apparel,Snacks,487,0.0024,0.0274,0.5592
+Air Coolers,Furnishing,81,0.0004,0.0219,0.5588
+Furnishing,Air Coolers,81,0.0004,0.01,0.5588
+Small Appliances,Beverages,291,0.0014,0.036,0.5582
+Beverages,Small Appliances,291,0.0014,0.0218,0.5582
+Laptops,Ethnic Wear,566,0.0027,0.0578,0.558
+Ethnic Wear,Laptops,566,0.0027,0.0264,0.558
+Grooming,Mobile Accessories,352,0.0017,0.0317,0.558
+Mobile Accessories,Grooming,352,0.0017,0.03,0.558
+Refrigerators,Dry Fruits,182,0.0009,0.04,0.5576
+Dry Fruits,Refrigerators,182,0.0009,0.0123,0.5576
+Staples,Footwear,655,0.0032,0.0643,0.5574
+Footwear,Staples,655,0.0032,0.0275,0.5574
+Makeup,Furnishing,237,0.0011,0.0218,0.5574
+Furnishing,Makeup,237,0.0011,0.0293,0.5574
+Air Conditioners,Mobile Accessories,131,0.0006,0.0317,0.5573
+Mobile Accessories,Air Conditioners,131,0.0006,0.0112,0.5573
+Home Decor,Footwear,567,0.0027,0.0642,0.5572
+Footwear,Home Decor,567,0.0027,0.0238,0.5572
+Laptops,Footwear,628,0.003,0.0642,0.5566
+Footwear,Laptops,628,0.003,0.0264,0.5566
+Women's Apparel,Cookware,390,0.0019,0.0218,0.5565
+Cookware,Women's Apparel,390,0.0019,0.0482,0.5565
+Fragrances,Smartphones,228,0.0011,0.0267,0.5563
+Smartphones,Fragrances,228,0.0011,0.023,0.5563
+Refrigerators,Staples,125,0.0006,0.0274,0.5561
+Staples,Refrigerators,125,0.0006,0.0123,0.5561
+Washing Machines,Small Appliances,89,0.0004,0.0217,0.556
+Small Appliances,Washing Machines,89,0.0004,0.011,0.556
+Air Coolers,Fragrances,85,0.0004,0.0229,0.5558
+Fragrances,Air Coolers,85,0.0004,0.01,0.5558
+Storage,Men's Apparel,498,0.0024,0.0478,0.5553
+Men's Apparel,Storage,498,0.0024,0.028,0.5553
+Sportswear,Ethnic Wear,399,0.0019,0.0575,0.5549
+Ethnic Wear,Sportswear,399,0.0019,0.0186,0.5549
+Washing Machines,Grooming,122,0.0006,0.0298,0.5548
+Grooming,Washing Machines,122,0.0006,0.011,0.5548
+Sportswear,Men's Apparel,331,0.0016,0.0477,0.5544
+Men's Apparel,Sportswear,331,0.0016,0.0186,0.5544
+Grooming,Footwear,709,0.0034,0.0639,0.5543
+Footwear,Grooming,709,0.0034,0.0298,0.5543
+Home Decor,Ethnic Wear,507,0.0025,0.0574,0.5542
+Ethnic Wear,Home Decor,507,0.0025,0.0237,0.5542
+Beverages,Fragrances,305,0.0015,0.0229,0.5541
+Fragrances,Beverages,305,0.0015,0.0358,0.5541
+Footwear,Sportswear,443,0.0021,0.0186,0.5539
+Sportswear,Footwear,443,0.0021,0.0639,0.5539
+Home Decor,Smartphones,235,0.0011,0.0266,0.5539
+Smartphones,Home Decor,235,0.0011,0.0237,0.5539
+Small Appliances,Snacks,219,0.0011,0.0271,0.5536
+Snacks,Small Appliances,219,0.0011,0.0216,0.5536
+Men's Apparel,Refrigerators,217,0.0011,0.0122,0.5535
+Refrigerators,Men's Apparel,217,0.0011,0.0476,0.5535
+Laptops,Dry Fruits,388,0.0019,0.0396,0.5533
+Dry Fruits,Laptops,388,0.0019,0.0262,0.5533
+Laptops,Men's Apparel,466,0.0023,0.0476,0.5533
+Men's Apparel,Laptops,466,0.0023,0.0262,0.5533
+Smartphones,Footwear,633,0.0031,0.0638,0.553
+Footwear,Smartphones,633,0.0031,0.0266,0.553
+Haircare,Ethnic Wear,477,0.0023,0.0573,0.553
+Ethnic Wear,Haircare,477,0.0023,0.0223,0.553
+Air Coolers,Grooming,110,0.0005,0.0297,0.5527
+Grooming,Air Coolers,110,0.0005,0.0099,0.5527
+Air Coolers,Staples,101,0.0005,0.0273,0.5524
+Staples,Air Coolers,101,0.0005,0.0099,0.5524
+Dry Fruits,Footwear,942,0.0046,0.0636,0.5521
+Footwear,Dry Fruits,942,0.0046,0.0396,0.5521
+Mobile Accessories,Women's Apparel,561,0.0027,0.0478,0.5519
+Women's Apparel,Mobile Accessories,561,0.0027,0.0314,0.5519
+Skincare,Footwear,529,0.0026,0.0636,0.5518
+Footwear,Skincare,529,0.0026,0.0222,0.5518
+Fragrances,Dry Fruits,337,0.0016,0.0395,0.5516
+Dry Fruits,Fragrances,337,0.0016,0.0228,0.5516
+Washing Machines,Haircare,91,0.0004,0.0222,0.5516
+Haircare,Washing Machines,91,0.0004,0.0109,0.5516
+Women's Apparel,Laptops,467,0.0023,0.0261,0.5514
+Laptops,Women's Apparel,467,0.0023,0.0477,0.5514
+Women's Apparel,Sportswear,331,0.0016,0.0185,0.5513
+Sportswear,Women's Apparel,331,0.0016,0.0477,0.5513
+Smartphones,Makeup,288,0.0014,0.029,0.5512
+Makeup,Smartphones,288,0.0014,0.0265,0.5512
+Headphones,Staples,315,0.0015,0.0272,0.5508
+Staples,Headphones,315,0.0015,0.0309,0.5508
+Mobile Accessories,Dry Fruits,463,0.0022,0.0394,0.5501
+Dry Fruits,Mobile Accessories,463,0.0022,0.0313,0.5501
+Skincare,Mobile Accessories,260,0.0013,0.0313,0.5499
+Mobile Accessories,Skincare,260,0.0013,0.0221,0.5499
+Cookware,Beverages,287,0.0014,0.0354,0.549
+Beverages,Cookware,287,0.0014,0.0215,0.549
+Fitness Equipment,Grooming,151,0.0007,0.0295,0.5485
+Grooming,Fitness Equipment,151,0.0007,0.0136,0.5485
+Fitness Equipment,Footwear,324,0.0016,0.0632,0.5483
+Footwear,Fitness Equipment,324,0.0016,0.0136,0.5483
+Beverages,Footwear,843,0.0041,0.0632,0.5483
+Footwear,Beverages,843,0.0041,0.0354,0.5483
+Haircare,Home Decor,195,0.0009,0.0234,0.5483
+Home Decor,Haircare,195,0.0009,0.0221,0.5483
+Winter Wear,Smartphones,362,0.0018,0.0263,0.5481
+Smartphones,Winter Wear,362,0.0018,0.0365,0.5481
+Fitness Equipment,Home Decor,120,0.0006,0.0234,0.5479
+Home Decor,Fitness Equipment,120,0.0006,0.0136,0.5479
+Storage,Dry Fruits,409,0.002,0.0393,0.5478
+Dry Fruits,Storage,409,0.002,0.0276,0.5478
+Fragrances,Headphones,262,0.0013,0.0307,0.5476
+Headphones,Fragrances,262,0.0013,0.0226,0.5476
+Outdoor & Cycling,Sweets & Gifting,170,0.0008,0.0322,0.5475
+Sweets & Gifting,Outdoor & Cycling,170,0.0008,0.014,0.5475
+Headphones,Winter Wear,422,0.002,0.0364,0.5474
+Winter Wear,Headphones,422,0.002,0.0307,0.5474
+Snacks,Women's Apparel,479,0.0023,0.0473,0.547
+Women's Apparel,Snacks,479,0.0023,0.0268,0.547
+Makeup,Home Decor,254,0.0012,0.0234,0.5469
+Home Decor,Makeup,254,0.0012,0.0288,0.5469
+Air Conditioners,Storage,114,0.0006,0.0276,0.5466
+Storage,Air Conditioners,114,0.0006,0.0109,0.5466
+Sportswear,Home Decor,162,0.0008,0.0234,0.5465
+Home Decor,Sportswear,162,0.0008,0.0184,0.5465
+Sweets & Gifting,Footwear,764,0.0037,0.0629,0.5456
+Footwear,Sweets & Gifting,764,0.0037,0.0321,0.5456
+Refrigerators,Sweets & Gifting,146,0.0007,0.0321,0.5451
+Sweets & Gifting,Refrigerators,146,0.0007,0.012,0.5451
+Home Decor,Winter Wear,320,0.0015,0.0363,0.5451
+Winter Wear,Home Decor,320,0.0015,0.0233,0.5451
+Laptops,Storage,269,0.0013,0.0275,0.5449
+Storage,Laptops,269,0.0013,0.0258,0.5449
+Cookware,Snacks,216,0.001,0.0267,0.5446
+Snacks,Cookware,216,0.001,0.0213,0.5446
+Refrigerators,Ethnic Wear,257,0.0012,0.0564,0.5444
+Ethnic Wear,Refrigerators,257,0.0012,0.012,0.5444
+Skincare,Smartwatches,194,0.0009,0.0233,0.5437
+Smartwatches,Skincare,194,0.0009,0.0219,0.5437
+Footwear,Headphones,726,0.0035,0.0305,0.5433
+Headphones,Footwear,726,0.0035,0.0626,0.5433
+Haircare,Smartwatches,194,0.0009,0.0233,0.5432
+Smartwatches,Haircare,194,0.0009,0.0219,0.5432
+Small Appliances,Fragrances,181,0.0009,0.0224,0.543
+Fragrances,Small Appliances,181,0.0009,0.0212,0.543
+Smartwatches,Sweets & Gifting,283,0.0014,0.0319,0.543
+Sweets & Gifting,Smartwatches,283,0.0014,0.0233,0.543
+Skincare,Smartphones,217,0.0011,0.0261,0.5429
+Smartphones,Skincare,217,0.0011,0.0219,0.5429
+Headphones,Sweets & Gifting,370,0.0018,0.0319,0.5429
+Sweets & Gifting,Headphones,370,0.0018,0.0305,0.5429
+Smartphones,Snacks,264,0.0013,0.0266,0.5428
+Snacks,Smartphones,264,0.0013,0.0261,0.5428
+Refrigerators,Fragrances,102,0.0005,0.0224,0.5425
+Fragrances,Refrigerators,102,0.0005,0.012,0.5425
+Air Conditioners,Men's Apparel,193,0.0009,0.0467,0.5424
+Men's Apparel,Air Conditioners,193,0.0009,0.0109,0.5424
+Headphones,Men's Apparel,541,0.0026,0.0467,0.5423
+Men's Apparel,Headphones,541,0.0026,0.0304,0.5423
+Washing Machines,Men's Apparel,191,0.0009,0.0467,0.542
+Men's Apparel,Washing Machines,191,0.0009,0.0107,0.542
+Women's Apparel,Home Decor,414,0.002,0.0232,0.542
+Home Decor,Women's Apparel,414,0.002,0.0469,0.542
+Haircare,Beverages,291,0.0014,0.035,0.5415
+Beverages,Haircare,291,0.0014,0.0218,0.5415
+Furnishing,Grooming,235,0.0011,0.0291,0.5415
+Grooming,Furnishing,235,0.0011,0.0212,0.5415
+Fragrances,Snacks,226,0.0011,0.0265,0.5411
+Snacks,Fragrances,226,0.0011,0.0223,0.5411
+Makeup,Men's Apparel,506,0.0024,0.0466,0.5409
+Men's Apparel,Makeup,506,0.0024,0.0285,0.5409
+Smartwatches,Ethnic Wear,496,0.0024,0.056,0.5399
+Ethnic Wear,Smartwatches,496,0.0024,0.0232,0.5399
+Winter Wear,Small Appliances,290,0.0014,0.0211,0.5399
+Small Appliances,Winter Wear,290,0.0014,0.0359,0.5399
+Fragrances,Men's Apparel,396,0.0019,0.0464,0.5396
+Men's Apparel,Fragrances,396,0.0019,0.0223,0.5396
+Storage,Grooming,302,0.0015,0.029,0.5396
+Grooming,Storage,302,0.0015,0.0272,0.5396
+Furnishing,Winter Wear,290,0.0014,0.0359,0.5396
+Winter Wear,Furnishing,290,0.0014,0.0211,0.5396
+Smartwatches,Winter Wear,318,0.0015,0.0359,0.5394
+Winter Wear,Smartwatches,318,0.0015,0.0231,0.5394
+Makeup,Women's Apparel,507,0.0025,0.0466,0.539
+Women's Apparel,Makeup,507,0.0025,0.0284,0.539
+Smartphones,Women's Apparel,463,0.0022,0.0466,0.5388
+Women's Apparel,Smartphones,463,0.0022,0.0259,0.5388
+Fragrances,Mobile Accessories,261,0.0013,0.0306,0.5383
+Mobile Accessories,Fragrances,261,0.0013,0.0222,0.5383
+Air Conditioners,Small Appliances,87,0.0004,0.021,0.5383
+Small Appliances,Air Conditioners,87,0.0004,0.0108,0.5383
+Grooming,Sweets & Gifting,351,0.0017,0.0316,0.538
+Sweets & Gifting,Grooming,351,0.0017,0.0289,0.538
+Fragrances,Home Decor,196,0.0009,0.023,0.538
+Home Decor,Fragrances,196,0.0009,0.0222,0.538
+Snacks,Ethnic Wear,564,0.0027,0.0557,0.5378
+Ethnic Wear,Snacks,564,0.0027,0.0263,0.5378
+Beverages,Men's Apparel,617,0.003,0.0463,0.5376
+Men's Apparel,Beverages,617,0.003,0.0347,0.5376
+Storage,Headphones,314,0.0015,0.0301,0.537
+Headphones,Storage,314,0.0015,0.0271,0.537
+Fitness Equipment,Air Conditioners,55,0.0003,0.0107,0.5362
+Air Conditioners,Fitness Equipment,55,0.0003,0.0133,0.5362
+Footwear,Snacks,625,0.003,0.0262,0.5358
+Snacks,Footwear,625,0.003,0.0618,0.5358
+Air Conditioners,Smartwatches,95,0.0005,0.023,0.5355
+Smartwatches,Air Conditioners,95,0.0005,0.0107,0.5355
+Haircare,Sweets & Gifting,262,0.0013,0.0315,0.5353
+Sweets & Gifting,Haircare,262,0.0013,0.0216,0.5353
+Small Appliances,Women's Apparel,373,0.0018,0.0462,0.5337
+Women's Apparel,Small Appliances,373,0.0018,0.0209,0.5337
+Snacks,Mobile Accessories,307,0.0015,0.0303,0.5336
+Mobile Accessories,Snacks,307,0.0015,0.0261,0.5336
+Men's Apparel,Furnishing,371,0.0018,0.0209,0.5335
+Furnishing,Men's Apparel,371,0.0018,0.0459,0.5335
+Home Decor,Smartwatches,202,0.001,0.0229,0.5334
+Smartwatches,Home Decor,202,0.001,0.0228,0.5334
+Mobile Accessories,Men's Apparel,539,0.0026,0.0459,0.5332
+Men's Apparel,Mobile Accessories,539,0.0026,0.0303,0.5332
+Home Decor,Headphones,264,0.0013,0.0299,0.533
+Headphones,Home Decor,264,0.0013,0.0228,0.533
+Refrigerators,Mobile Accessories,138,0.0007,0.0303,0.5328
+Mobile Accessories,Refrigerators,138,0.0007,0.0117,0.5328
+Mobile Accessories,Footwear,721,0.0035,0.0614,0.5324
+Footwear,Mobile Accessories,721,0.0035,0.0303,0.5324
+Outdoor & Cycling,Footwear,324,0.0016,0.0614,0.5322
+Footwear,Outdoor & Cycling,324,0.0016,0.0136,0.5322
+Snacks,Winter Wear,358,0.0017,0.0354,0.5319
+Winter Wear,Snacks,358,0.0017,0.0261,0.5319
+Cookware,Smartphones,207,0.001,0.0256,0.5318
+Smartphones,Cookware,207,0.001,0.0208,0.5318
+Smartwatches,Footwear,543,0.0026,0.0613,0.5314
+Footwear,Smartwatches,543,0.0026,0.0228,0.5314
+Staples,Smartphones,260,0.0013,0.0255,0.5307
+Smartphones,Staples,260,0.0013,0.0262,0.5307
+Laptops,Makeup,273,0.0013,0.0279,0.5301
+Makeup,Laptops,273,0.0013,0.0251,0.5301
+Sweets & Gifting,Men's Apparel,554,0.0027,0.0456,0.5299
+Men's Apparel,Sweets & Gifting,554,0.0027,0.0312,0.5299
+Headphones,Air Coolers,110,0.0005,0.0095,0.5291
+Air Coolers,Headphones,110,0.0005,0.0297,0.5291
+Haircare,Men's Apparel,379,0.0018,0.0455,0.5291
+Men's Apparel,Haircare,379,0.0018,0.0213,0.5291
+Beverages,Ethnic Wear,731,0.0035,0.0548,0.5289
+Ethnic Wear,Beverages,731,0.0035,0.0341,0.5289
+Washing Machines,Snacks,106,0.0005,0.0259,0.5285
+Snacks,Washing Machines,106,0.0005,0.0105,0.5285
+Air Coolers,Outdoor & Cycling,50,0.0002,0.0135,0.5279
+Outdoor & Cycling,Air Coolers,50,0.0002,0.0095,0.5279
+Fitness Equipment,Smartwatches,116,0.0006,0.0226,0.5275
+Smartwatches,Fitness Equipment,116,0.0006,0.0131,0.5275
+Storage,Smartphones,264,0.0013,0.0253,0.527
+Smartphones,Storage,264,0.0013,0.0266,0.527
+Outdoor & Cycling,Cookware,109,0.0005,0.0206,0.5266
+Cookware,Outdoor & Cycling,109,0.0005,0.0135,0.5266
+Ethnic Wear,Fragrances,465,0.0023,0.0217,0.5262
+Fragrances,Ethnic Wear,465,0.0023,0.0545,0.5262
+Air Conditioners,Furnishing,85,0.0004,0.0206,0.5256
+Furnishing,Air Conditioners,85,0.0004,0.0105,0.5256
+Dry Fruits,Women's Apparel,673,0.0033,0.0455,0.5254
+Women's Apparel,Dry Fruits,673,0.0033,0.0377,0.5254
+Skincare,Cookware,171,0.0008,0.0206,0.5246
+Cookware,Skincare,171,0.0008,0.0211,0.5246
+Staples,Men's Apparel,460,0.0022,0.0451,0.5244
+Men's Apparel,Staples,460,0.0022,0.0259,0.5244
+Storage,Makeup,287,0.0014,0.0275,0.5234
+Makeup,Storage,287,0.0014,0.0264,0.5234
+Cookware,Staples,209,0.001,0.0258,0.5231
+Staples,Cookware,209,0.001,0.0205,0.5231
+Snacks,Grooming,284,0.0014,0.0281,0.5226
+Grooming,Snacks,284,0.0014,0.0256,0.5226
+Air Conditioners,Sweets & Gifting,127,0.0006,0.0307,0.5224
+Sweets & Gifting,Air Conditioners,127,0.0006,0.0105,0.5224
+Haircare,Laptops,206,0.001,0.0248,0.5224
+Laptops,Haircare,206,0.001,0.0211,0.5224
+Home Decor,Mobile Accessories,262,0.0013,0.0297,0.522
+Mobile Accessories,Home Decor,262,0.0013,0.0223,0.522
+Furnishing,Ethnic Wear,437,0.0021,0.0541,0.5218
+Ethnic Wear,Furnishing,437,0.0021,0.0204,0.5218
+Cookware,Winter Wear,281,0.0014,0.0347,0.5217
+Winter Wear,Cookware,281,0.0014,0.0205,0.5217
+Winter Wear,Refrigerators,158,0.0008,0.0115,0.5215
+Refrigerators,Winter Wear,158,0.0008,0.0347,0.5215
+Makeup,Headphones,318,0.0015,0.0293,0.5214
+Headphones,Makeup,318,0.0015,0.0274,0.5214
+Beverages,Smartphones,334,0.0016,0.025,0.521
+Smartphones,Beverages,334,0.0016,0.0336,0.521
+Small Appliances,Mobile Accessories,239,0.0012,0.0296,0.5205
+Mobile Accessories,Small Appliances,239,0.0012,0.0203,0.5205
+Beverages,Sportswear,233,0.0011,0.0175,0.5202
+Sportswear,Beverages,233,0.0011,0.0336,0.5202
+Smartwatches,Women's Apparel,399,0.0019,0.045,0.5202
+Women's Apparel,Smartwatches,399,0.0019,0.0223,0.5202
+Furnishing,Dry Fruits,301,0.0015,0.0373,0.5199
+Dry Fruits,Furnishing,301,0.0015,0.0203,0.5199
+Storage,Sweets & Gifting,318,0.0015,0.0305,0.519
+Sweets & Gifting,Storage,318,0.0015,0.0262,0.519
+Cookware,Laptops,199,0.001,0.0246,0.5187
+Laptops,Cookware,199,0.001,0.0203,0.5187
+Small Appliances,Headphones,235,0.0011,0.0291,0.5186
+Headphones,Small Appliances,235,0.0011,0.0203,0.5186
+Laptops,Air Coolers,91,0.0004,0.0093,0.5184
+Air Coolers,Laptops,91,0.0004,0.0246,0.5184
+Beverages,Washing Machines,137,0.0007,0.0103,0.5183
+Washing Machines,Beverages,137,0.0007,0.0335,0.5183
+Air Conditioners,Footwear,247,0.0012,0.0597,0.5182
+Footwear,Air Conditioners,247,0.0012,0.0104,0.5182
+Outdoor & Cycling,Staples,135,0.0007,0.0256,0.5181
+Staples,Outdoor & Cycling,135,0.0007,0.0132,0.5181
+Footwear,Fragrances,509,0.0025,0.0214,0.5178
+Fragrances,Footwear,509,0.0025,0.0597,0.5178
+Air Coolers,Small Appliances,75,0.0004,0.0202,0.5178
+Small Appliances,Air Coolers,75,0.0004,0.0093,0.5178
+Air Coolers,Footwear,221,0.0011,0.0596,0.5174
+Footwear,Air Coolers,221,0.0011,0.0093,0.5174
+Skincare,Winter Wear,286,0.0014,0.0344,0.5171
+Winter Wear,Skincare,286,0.0014,0.0208,0.5171
+Storage,Ethnic Wear,558,0.0027,0.0536,0.5167
+Ethnic Wear,Storage,558,0.0027,0.0261,0.5167
+Storage,Mobile Accessories,306,0.0015,0.0294,0.5164
+Mobile Accessories,Storage,306,0.0015,0.0261,0.5164
+Outdoor & Cycling,Smartphones,131,0.0006,0.0248,0.5161
+Smartphones,Outdoor & Cycling,131,0.0006,0.0132,0.5161
+Snacks,Home Decor,223,0.0011,0.022,0.5158
+Home Decor,Snacks,223,0.0011,0.0253,0.5158
+Haircare,Air Coolers,77,0.0004,0.0093,0.5157
+Air Coolers,Haircare,77,0.0004,0.0208,0.5157
+Outdoor & Cycling,Refrigerators,60,0.0003,0.0114,0.5153
+Refrigerators,Outdoor & Cycling,60,0.0003,0.0132,0.5153
+Cookware,Men's Apparel,358,0.0017,0.0442,0.5137
+Men's Apparel,Cookware,358,0.0017,0.0201,0.5137
+Outdoor & Cycling,Ethnic Wear,281,0.0014,0.0532,0.5135
+Ethnic Wear,Outdoor & Cycling,281,0.0014,0.0131,0.5135
+Women's Apparel,Grooming,493,0.0024,0.0276,0.5135
+Grooming,Women's Apparel,493,0.0024,0.0444,0.5135
+Washing Machines,Smartphones,101,0.0005,0.0247,0.5132
+Smartphones,Washing Machines,101,0.0005,0.0102,0.5132
+Fitness Equipment,Refrigerators,58,0.0003,0.0113,0.5132
+Refrigerators,Fitness Equipment,58,0.0003,0.0127,0.5132
+Skincare,Laptops,202,0.001,0.0243,0.5127
+Laptops,Skincare,202,0.001,0.0206,0.5127
+Haircare,Snacks,209,0.001,0.0251,0.5126
+Snacks,Haircare,209,0.001,0.0207,0.5126
+Grooming,Men's Apparel,489,0.0024,0.0441,0.5121
+Men's Apparel,Grooming,489,0.0024,0.0275,0.5121
+Grooming,Winter Wear,377,0.0018,0.034,0.5109
+Winter Wear,Grooming,377,0.0018,0.0274,0.5109
+Air Coolers,Ethnic Wear,196,0.0009,0.0529,0.5104
+Ethnic Wear,Air Coolers,196,0.0009,0.0092,0.5104
+Small Appliances,Ethnic Wear,427,0.0021,0.0529,0.5102
+Ethnic Wear,Small Appliances,427,0.0021,0.0199,0.5102
+Makeup,Sweets & Gifting,326,0.0016,0.03,0.51
+Sweets & Gifting,Makeup,326,0.0016,0.0268,0.51
+Sportswear,Refrigerators,78,0.0004,0.0112,0.5099
+Refrigerators,Sportswear,78,0.0004,0.0171,0.5099
+Small Appliances,Sweets & Gifting,242,0.0012,0.03,0.5096
+Sweets & Gifting,Small Appliances,242,0.0012,0.0199,0.5096
+Beverages,Mobile Accessories,386,0.0019,0.0289,0.509
+Mobile Accessories,Beverages,386,0.0019,0.0329,0.509
+Smartwatches,Snacks,221,0.0011,0.0249,0.509
+Snacks,Smartwatches,221,0.0011,0.0218,0.509
+Fitness Equipment,Skincare,105,0.0005,0.0205,0.5089
+Skincare,Fitness Equipment,105,0.0005,0.0126,0.5089
+Washing Machines,Storage,105,0.0005,0.0256,0.5084
+Storage,Washing Machines,105,0.0005,0.0101,0.5084
+Dry Fruits,Men's Apparel,647,0.0031,0.0437,0.5079
+Men's Apparel,Dry Fruits,647,0.0031,0.0364,0.5079
+Washing Machines,Dry Fruits,149,0.0007,0.0364,0.5079
+Dry Fruits,Washing Machines,149,0.0007,0.0101,0.5079
+Skincare,Refrigerators,93,0.0005,0.0112,0.5072
+Refrigerators,Skincare,93,0.0005,0.0204,0.5072
+Grooming,Beverages,363,0.0018,0.0327,0.5068
+Beverages,Grooming,363,0.0018,0.0272,0.5068
+Dry Fruits,Cookware,293,0.0014,0.0198,0.505
+Cookware,Dry Fruits,293,0.0014,0.0362,0.505
+Staples,Ethnic Wear,533,0.0026,0.0523,0.5046
+Ethnic Wear,Staples,533,0.0026,0.0249,0.5046
+Skincare,Furnishing,164,0.0008,0.0197,0.5042
+Furnishing,Skincare,164,0.0008,0.0203,0.5042
+Haircare,Women's Apparel,363,0.0018,0.0436,0.504
+Women's Apparel,Haircare,363,0.0018,0.0203,0.504
+Skincare,Washing Machines,83,0.0004,0.01,0.5036
+Washing Machines,Skincare,83,0.0004,0.0203,0.5036
+Washing Machines,Mobile Accessories,117,0.0006,0.0286,0.5026
+Mobile Accessories,Washing Machines,117,0.0006,0.01,0.5026
+Refrigerators,Snacks,112,0.0005,0.0246,0.5019
+Snacks,Refrigerators,112,0.0005,0.0111,0.5019
+Staples,Winter Wear,340,0.0016,0.0334,0.5015
+Winter Wear,Staples,340,0.0016,0.0247,0.5015
+Haircare,Footwear,481,0.0023,0.0578,0.5013
+Footwear,Haircare,481,0.0023,0.0202,0.5013
+Furnishing,Mobile Accessories,230,0.0011,0.0285,0.5006
+Mobile Accessories,Furnishing,230,0.0011,0.0196,0.5006
+Refrigerators,Storage,115,0.0006,0.0252,0.5004
+Storage,Refrigerators,115,0.0006,0.011,0.5004
+Laptops,Grooming,263,0.0013,0.0269,0.5003
+Grooming,Laptops,263,0.0013,0.0237,0.5003
+Fragrances,Laptops,202,0.001,0.0237,0.5
+Laptops,Fragrances,202,0.001,0.0206,0.5
+Staples,Small Appliances,199,0.001,0.0195,0.4994
+Small Appliances,Staples,199,0.001,0.0246,0.4994
+Fragrances,Staples,210,0.001,0.0246,0.4991
+Staples,Fragrances,210,0.001,0.0206,0.4991
+Winter Wear,Fragrances,283,0.0014,0.0206,0.499
+Fragrances,Winter Wear,283,0.0014,0.0332,0.499
+Makeup,Ethnic Wear,562,0.0027,0.0517,0.4989
+Ethnic Wear,Makeup,562,0.0027,0.0263,0.4989
+Smartwatches,Sportswear,148,0.0007,0.0167,0.4972
+Sportswear,Smartwatches,148,0.0007,0.0213,0.4972
+Ethnic Wear,Skincare,428,0.0021,0.02,0.4966
+Skincare,Ethnic Wear,428,0.0021,0.0515,0.4966
+Makeup,Footwear,622,0.003,0.0572,0.4964
+Footwear,Makeup,622,0.003,0.0261,0.4964
+Air Coolers,Smartphones,88,0.0004,0.0238,0.4941
+Smartphones,Air Coolers,88,0.0004,0.0089,0.4941
+Outdoor & Cycling,Furnishing,102,0.0005,0.0193,0.4938
+Furnishing,Outdoor & Cycling,102,0.0005,0.0126,0.4938
+Sweets & Gifting,Women's Apparel,519,0.0025,0.0427,0.4937
+Women's Apparel,Sweets & Gifting,519,0.0025,0.029,0.4937
+Air Conditioners,Cookware,80,0.0004,0.0194,0.4936
+Cookware,Air Conditioners,80,0.0004,0.0099,0.4936
+Dry Fruits,Air Coolers,131,0.0006,0.0089,0.4934
+Air Coolers,Dry Fruits,131,0.0006,0.0354,0.4934
+Small Appliances,Footwear,459,0.0022,0.0568,0.493
+Footwear,Small Appliances,459,0.0022,0.0193,0.493
+Fitness Equipment,Cookware,99,0.0005,0.0193,0.4927
+Cookware,Fitness Equipment,99,0.0005,0.0122,0.4927
+Skincare,Headphones,229,0.0011,0.0275,0.4908
+Headphones,Skincare,229,0.0011,0.0198,0.4908
+Outdoor & Cycling,Winter Wear,172,0.0008,0.0326,0.4897
+Winter Wear,Outdoor & Cycling,172,0.0008,0.0125,0.4897
+Beverages,Home Decor,279,0.0014,0.0209,0.4896
+Home Decor,Beverages,279,0.0014,0.0316,0.4896
+Snacks,Sportswear,166,0.0008,0.0164,0.4885
+Sportswear,Snacks,166,0.0008,0.0239,0.4885
+Washing Machines,Headphones,112,0.0005,0.0274,0.4875
+Headphones,Washing Machines,112,0.0005,0.0097,0.4875
+Makeup,Winter Wear,352,0.0017,0.0324,0.4869
+Winter Wear,Makeup,352,0.0017,0.0256,0.4869
+Air Conditioners,Staples,99,0.0005,0.0239,0.4853
+Staples,Air Conditioners,99,0.0005,0.0097,0.4853
+Air Conditioners,Smartphones,96,0.0005,0.0232,0.4831
+Smartphones,Air Conditioners,96,0.0005,0.0097,0.4831
+Beverages,Winter Wear,426,0.0021,0.0319,0.4803
+Winter Wear,Beverages,426,0.0021,0.031,0.4803
+Skincare,Sweets & Gifting,233,0.0011,0.028,0.4765
+Sweets & Gifting,Skincare,233,0.0011,0.0192,0.4765
+Makeup,Cookware,203,0.001,0.0187,0.4764
+Cookware,Makeup,203,0.001,0.0251,0.4764
+Sweets & Gifting,Air Coolers,103,0.0005,0.0085,0.4727
+Air Coolers,Sweets & Gifting,103,0.0005,0.0278,0.4727
+Washing Machines,Sweets & Gifting,112,0.0005,0.0274,0.4652
+Sweets & Gifting,Washing Machines,112,0.0005,0.0092,0.4652
+Skincare,Small Appliances,151,0.0007,0.0182,0.4645
+Small Appliances,Skincare,151,0.0007,0.0187,0.4645
+Air Conditioners,Snacks,94,0.0005,0.0227,0.4642
+Snacks,Air Conditioners,94,0.0005,0.0093,0.4642
+Outdoor & Cycling,Home Decor,102,0.0005,0.0193,0.4521
+Home Decor,Outdoor & Cycling,102,0.0005,0.0116,0.4521
+Air Conditioners,Ethnic Wear,192,0.0009,0.0464,0.4481
+Ethnic Wear,Air Conditioners,192,0.0009,0.009,0.4481
+Air Conditioners,Home Decor,79,0.0004,0.0191,0.4472
+Home Decor,Air Conditioners,79,0.0004,0.009,0.4472
+Winter Wear,Sportswear,204,0.001,0.0148,0.4421
+Sportswear,Winter Wear,204,0.001,0.0294,0.4421
+Laptops,Winter Wear,287,0.0014,0.0293,0.4409
+Winter Wear,Laptops,287,0.0014,0.0209,0.4409
+Home Decor,Air Coolers,68,0.0003,0.0077,0.4295
+Air Coolers,Home Decor,68,0.0003,0.0184,0.4295
+Air Conditioners,Dry Fruits,125,0.0006,0.0302,0.422
+Dry Fruits,Air Conditioners,125,0.0006,0.0084,0.422
+Air Coolers,Winter Wear,76,0.0004,0.0205,0.3084
+Winter Wear,Air Coolers,76,0.0004,0.0055,0.3084
+Air Conditioners,Winter Wear,80,0.0004,0.0194,0.2909
+Winter Wear,Air Conditioners,80,0.0004,0.0058,0.2909

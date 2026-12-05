@@ -1,0 +1,8 @@
+acquisition_channel,customers_acquired,revenue_12m_per_customer,ltv_12m_contribution,acquisition_spend,cac,ltv_to_cac,payback_ratio_90d
+Referral,2678,45780.0,4708.0,2233686.0,834.0,5.64,2.73
+Social Ads,5920,27028.0,2855.0,3342931.0,565.0,5.06,2.78
+Paid Search,5881,33113.0,3417.0,4288471.0,729.0,4.69,2.46
+Affiliate,3114,27734.0,3027.0,2801396.0,900.0,3.37,1.9
+Influencer,2369,29830.0,3045.0,3316067.0,1400.0,2.18,1.21
+Organic,5792,41068.0,4333.0,,,,
+Offline Store,2249,49507.0,5586.0,,,,

@@ -1,0 +1,201 @@
+customer_id,signup_date,city,gender,age,acquisition_channel,loyalty_member
+C018456,2025-03-02,Raipur,M,28.0,Influencer,N
+C024303,2025-09-01,Lucknow,Male,27.0,Social Ads,No
+C015383,2024-11-18,Delhi,Male,29.0,Social Ads,N
+C001163,12/03/2023,Ahmedabad,Female,37.0,Offline Store,1
+C020074,2025-04-25,Kolkata,Female,25.0,Paid Search,0
+C037700,2026-07-29,Guwahati,F,29.0,Influencer,No
+C028725,2025-12-20,Raipur,Female,30.0,Paid Search,No
+C001115,10/03/2023,BLR,Male,27.0,Paid Search,No
+C006688,2023-12-15,bengaluru,Female,24.0,Social Ads,0
+C027628,2025-11-21,kolkata,Male,36.0,Referral,1
+C038768,2026-08-21,Madras,Male,43.0,Offline Store,0
+C029144,2025-12-29,Bengaluru,Female,29.0,Referral,No
+C011399,2024-07-02,New Delhi,Male,25.0,Affiliate,No
+C015768,01/12/2024,Coimbatore,Other,18.0,Social Ads,N
+C023432,2025-08-07,Lucknow,Female,36.0,Organic,0
+C040304,2026-09-23,Pune,F,30.0,Influencer,No
+C021195,2025-05-30,Ahmedabad,Male,41.0,Organic,Y
+C034125,2026-05-06,Mumbai,Female,,Paid Search,No
+C008933,2024-03-24,Kolkata,Female,37.0,Referral,N
+C009732,2024-04-29,Indore,Male,26.0,Paid Search,0
+C038355,2026-08-12,Coimbatore,M,23.0,Social Ads,N
+C036860,2026-07-09,Pune,Male,35.0,Influencer,N
+C010836,2024-06-13,Kochi,M,32.0,Organic,1
+C040969,2026-10-07,Delhi,M,39.0,Offline Store,0
+C038590,2026-08-17,Jaipur,Female,45.0,Social Ads,No
+C013257,2024-09-12,Kolkata,Female,42.0,Social Ads,No
+C041731,2026-10-18,Mumbai,F,32.0,Organic,N
+C015608,2024-11-26,Coimbatore,Male,28.0,Organic,No
+C032319,2026-03-22,MUMBAI ,F,26.0,Social Ads,1
+C009282,2024-04-09,Hyderabad,M,31.0,Organic,No
+C004507,2023-09-09,Chennai,Male,33.0,Social Ads,Y
+C022428,2025-07-06,Kochi,Female,18.0,Organic,N
+C041298,2026-10-12,Udaipur,Male,25.0,Social Ads,0
+C021450,06/06/2025,delhi ,Male,25.0,Influencer,No
+C007322,13/01/2024,Delhi,F,22.0,Paid Search,Y
+C026127,2025-10-15,Mumbai,M,20.0,Paid Search,0
+C035027,28/05/2026,Delhi,Female,25.0,Influencer,Yes
+C022226,2025-07-01,Coimbatore,M,,Paid Search,0
+C025716,2025-10-04,Delhi,M,28.0,Influencer,N
+C019641,2025-04-12,Chennai,Female,23.0,Social Ads,0
+C004708,2023-09-18,Chennai,Female,44.0,Organic,1
+C021290,2025-06-02,Lucknow,Male,32.0,Social Ads,No
+C036596,2026-07-03,Delhi,Female,21.0,Social Ads,No
+C009268,2024-04-08,Bhubaneswar,Female,24.0,Social Ads,0
+C042941,2026-11-08,Lucknow,Female,35.0,Organic,No
+C021053,2025-05-25,Mumbai,M,33.0,Social Ads,No
+C034662,2026-05-19,Ahmedabad,Female,20.0,Influencer,0
+C017803,2025-02-07,Bengaluru,M,39.0,Organic,0
+C012363,2024-08-09,mumbai,Male,36.0,Paid Search,No
+C038375,2026-08-13,Bengaluru,Female,26.0,Referral,N
+C008338,2024-02-25,Madras,Male,19.0,Organic,N
+C033295,2026-04-17,Surat,Female,52.0,Social Ads,N
+C001645,2023-04-10,Kolkata,Female,42.0,Influencer,N
+C023209,31/07/2025,Coimbatore,Female,40.0,Organic,N
+C021014,2025-05-24,Indore,Male,29.0,Social Ads,Yes
+C019373,02/04/2025,Nagpur,Female,31.0,Social Ads,No
+C024740,2025-09-12,Mumbai,Male,44.0,Paid Search,N
+C012408,2024-08-11,Mumbai,Female,37.0,Paid Search,N
+C037356,2026-07-21,Bangalore,Female,28.0,Influencer,1
+C030079,2026-01-23,Raipur,Male,20.0,Organic,0
+C043634,2026-11-21,Surat,Male,18.0,Organic,Yes
+C001705,14/04/2023,Lucknow,Female,22.0,Paid Search,0
+C026597,2025-10-27,Hyderabad,Female,36.0,Organic,No
+C041119,2026-10-10,Indore,other,38.0,Influencer,N
+C031337,2026-02-24,Chandigarh,Female,,Organic,N
+C011791,2024-07-18,Dehradun,Male,37.0,Paid Search,N
+C038232,2026-08-10,chennai,F,,Influencer,No
+C003805,2023-08-06,delhi ,Female,45.0,Influencer,Y
+C004036,2023-08-16,Jaipur,F,19.0,Influencer,No
+C025305,2025-09-26,Bengaluru,Other,33.0,Referral,0
+C001378,2023-03-26,Bhubaneswar,M,31.0,Organic,Yes
+C041914,2026-10-21,Mumbai,Female,23.0,Organic,Y
+C043116,2026-11-12,Guwahati,F,23.0,Influencer,0
+C042209,2026-10-27,Coimbatore,F,27.0,Organic,0
+C036212,2026-06-25,Kochi,Female,33.0,Affiliate,Y
+C011190,2024-06-25,Lucknow,Female,39.0,Organic,No
+C015594,2024-11-25,Mumbai,Female,35.0,Paid Search,No
+C031609,2026-03-04,Jaipur,Male,31.0,Referral,N
+C033344,18/04/2026,Jaipur,M,40.0,Organic,Y
+C006435,2023-12-03,Jaipur,Female,44.0,Paid Search,Y
+C022467,2025-07-07,Coimbatore,Male,29.0,Paid Search,No
+C014701,2024-10-28,Varanasi,M,20.0,Social Ads,N
+C013586,2024-09-23,Bengaluru,Male,39.0,Organic,0
+C017434,2025-01-26,Bengaluru,Female,18.0,Social Ads,No
+C015125,2024-11-09,Bhubaneswar,F,41.0,Referral,0
+C041941,2026-10-21,Delhi,F,,Social Ads,N
+C040728,2026-10-01,Varanasi,M,22.0,Affiliate,N
+C005941,2023-11-12,Bangalore,F,28.0,Organic,N
+C017051,2025-01-13,Bengaluru,M,27.0,Influencer,0
+C040829,2026-10-04,Bhubaneswar,Male,25.0,Referral,N
+C003426,2023-07-15,Bengaluru,Female,22.0,Social Ads,N
+C024173,2025-08-28,Jaipur,Female,37.0,Social Ads,0
+C038545,2026-08-16,Jaipur,Female,24.0,Organic,N
+C013154,2024-09-08,Udaipur,Female,29.0,Affiliate,No
+C006866,2023-12-24,Hyderabad,Female,29.0,Affiliate,0
+C035973,2026-06-20,Jaipur,Female,38.0,Social Ads,N
+C014300,2024-10-15,kolkata,M,48.0,Paid Search,Yes
+C015885,2024-12-06,Pune,Female,40.0,Offline Store,No
+C012267,2024-08-06,Udaipur,M,35.0,Social Ads,N
+C001378,2023-03-26,Bhubaneswar,M,31.0,Organic,Yes
+C003289,2023-07-08,Bhubaneswar,Female,49.0,Paid Search,0
+C021547,09/06/2025,Lucknow,M,36.0,Social Ads,No
+C029535,2026-01-08,chennai,Male,25.0,Affiliate,N
+C033885,01/05/2026,Indore,M,32.0,Paid Search,No
+C043524,2026-11-19,Lucknow,Male,28.0,Social Ads,N
+C032320,22/03/2026,Jaipur,Male,39.0,Organic,Y
+C029083,2025-12-28,Udaipur,F,19.0,Social Ads,No
+C001332,2023-03-22,Guwahati,Male,29.0,Paid Search,N
+C023445,2025-08-07,Chandigarh,Female,24.0,Organic,N
+C003987,2023-08-14,Mysuru,other,34.0,Social Ads,0
+C000673,10/02/2023,Nagpur,Male,20.0,Paid Search,0
+C001499,2023-04-02,Delhi,Female,31.0,Social Ads,N
+C020651,13/05/2025,Nagpur,Female,42.0,Organic,0
+C016643,2024-12-30,Raipur,F,28.0,Social Ads,N
+C000885,2023-02-24,Delhi,Female,25.0,Referral,1
+C005187,2023-10-13,Madras,Male,31.0,Referral,Y
+C016675,2024-12-31,Kochi,Male,50.0,Organic,Y
+C034568,2026-05-16,Indore,Female,32.0,Paid Search,N
+C017888,2025-02-10,Mumbai,Male,39.0,Social Ads,No
+C015189,11/11/2024,BLR,Male,32.0,Offline Store,Y
+C038821,2026-08-22,Pune,Male,23.0,Paid Search,No
+C027935,2025-11-29,Mumbai,Female,,Social Ads,No
+C024106,2025-08-26,Delhi,M,27.0,Organic,Yes
+C001789,2023-04-20,Chennai,Female,32.0,Referral,N
+C032167,2026-03-19,Lucknow,Other,29.0,Social Ads,0
+C043700,2026-11-22,Bengaluru,M,36.0,Organic,0
+C004306,2023-08-29,Chennai,Male,18.0,Offline Store,1
+C018742,2025-03-12,Bengaluru,M,44.0,Paid Search,0
+C001122,2023-03-10,Ahmedabad,Female,19.0,Organic,0
+C029043,2025-12-27,Ranchi,Male,31.0,Influencer,No
+C010947,2024-06-16,delhi ,F,27.0,Paid Search,No
+C038062,2026-08-06,Chennai,Male,30.0,Organic,N
+C018924,2025-03-18,Jaipur,M,18.0,Paid Search,N
+C003001,23/06/2023,Lucknow,Female,27.0,Organic,0
+C022889,2025-07-21,Pune,F,33.0,Social Ads,N
+C031446,2026-02-27,Guwahati,Female,35.0,Social Ads,0
+C013642,2024-09-26,Kolkata,Male,18.0,Social Ads,N
+C040362,2026-09-24,Coimbatore,Female,27.0,Organic,No
+C007097,2024-01-03,Bangalore,F,24.0,Affiliate,0
+C038052,2026-08-06,BLR,Female,35.0,Social Ads,No
+C021467,2025-06-07,Dehradun,Male,18.0,Organic,N
+C014201,2024-10-12,BLR,F,32.0,Social Ads,No
+C036244,2026-06-25,Bhubaneswar,Female,41.0,Paid Search,0
+C012513,2024-08-15,Dehradun,Male,28.0,Social Ads,No
+C023842,2025-08-18,Coimbatore,Female,47.0,Paid Search,0
+C035967,2026-06-19,Hyderabad,Male,20.0,Organic,N
+C022571,2025-07-11,Pune,Male,35.0,Social Ads,N
+C041246,2026-10-11,Jaipur,Male,29.0,Influencer,N
+C010993,2024-06-18,Bengaluru,Male,38.0,Referral,1
+C012651,2024-08-20,Pune,Male,28.0,Offline Store,0
+C036666,2026-07-05,Mysuru,Female,25.0,Organic,Yes
+C027959,29/11/2025,Coimbatore,Male,35.0,Social Ads,No
+C029344,2026-01-04,Surat,Male,39.0,Influencer,No
+C035602,2026-06-11,Delhi,Male,27.0,Affiliate,N
+C024449,2025-09-05,Ahmedabad,Female,28.0,Social Ads,N
+C039504,2026-09-06,Chennai,F,30.0,Paid Search,No
+C012148,2024-08-01,Dehradun,Male,19.0,Affiliate,N
+C009729,2024-04-29,Coimbatore,Male,36.0,Social Ads,No
+C003698,2023-07-31,Coimbatore,Female,43.0,Offline Store,Yes
+C042044,2026-10-23,Chennai,Female,32.0,Organic,No
+C033888,2026-05-01,Mumbai,Female,27.0,Affiliate,N
+C017294,2025-01-21,Madras,Male,32.0,Affiliate,Y
+C041728,2026-10-18,Guwahati,Male,49.0,Paid Search,Yes
+C014515,2024-10-23,Ahmedabad,M,18.0,Influencer,0
+C000298,2023-01-19,Hyderabad,Male,35.0,Social Ads,Y
+C039903,15/09/2026,Pune,M,18.0,Organic,1
+C009208,2024-04-06,Bengaluru,Male,43.0,Organic,Y
+C020871,2025-05-19,Mumbai,Female,29.0,Offline Store,No
+C037851,2026-08-02,Lucknow,Male,35.0,Social Ads,N
+C024076,2025-08-25,Mumbai,Male,22.0,Paid Search,N
+C031228,2026-02-22,mumbai,M,20.0,Affiliate,0
+C022533,2025-07-10,Kolkata,F,23.0,Affiliate,No
+C000812,2023-02-19,Indore,Female,38.0,Social Ads,N
+C037198,2026-07-17,Bhubaneswar,Male,33.0,Social Ads,N
+C036162,23/06/2026,Chennai,Male,37.0,Social Ads,No
+C029995,2026-01-21,Chennai,Male,27.0,Social Ads,N
+C017556,30/01/2025,varanasi,Female,25.0,Referral,1
+C007268,2024-01-10,Ahmedabad,F,21.0,Paid Search,No
+C000647,2023-02-09,Bengaluru,M,28.0,Paid Search,0
+C008542,2024-03-06,Dehradun,Female,28.0,Paid Search,0
+C038879,2026-08-23,Pune,F,35.0,Paid Search,N
+C007933,2024-02-08,Delhi,Female,35.0,Paid Search,0
+C039242,2026-09-01,Hyderabad,Male,40.0,Paid Search,0
+C025431,2025-09-28,Jaipur,F,29.0,Affiliate,0
+C027671,23/11/2025,Mumbai,Female,48.0,Affiliate,0
+C015143,10/11/2024,Delhi,F,,Paid Search,No
+C014748,2024-10-30,Bengaluru,Female,27.0,Offline Store,No
+C030828,2026-02-11,Hyderabad,Male,42.0,Referral,Y
+C027696,2025-11-23,Coimbatore,M,18.0,Offline Store,0
+C001220,2023-03-16,Mumbai,Female,21.0,Affiliate,No
+C008666,2024-03-11,Surat,Female,,Social Ads,0
+C034686,19/05/2026,Madras,Male,25.0,Social Ads,N
+C030910,2026-02-14,Hyderabad,Female,23.0,Social Ads,No
+C010429,2024-05-27,Varanasi,F,33.0,Referral,Yes
+C032195,19/03/2026,Raipur,F,22.0,Paid Search,N
+C040616,2026-09-29,Jaipur,Male,25.0,Affiliate,0
+C026726,2025-10-30,Lucknow,F,28.0,Organic,No
+C009190,2024-04-05,Kolkata,Male,34.0,Social Ads,No
+C002112,2023-05-07,Chandigarh,Female,28.0,Social Ads,Yes
+C023061,2025-07-26,Bombay,Male,34.0,Social Ads,No

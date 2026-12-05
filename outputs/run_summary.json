@@ -1,0 +1,125 @@
+{
+  "row_counts": {
+    "dim_date": 1551,
+    "dim_city": 24,
+    "dim_product": 362,
+    "dim_customer": 44165,
+    "fact_orders": 206542,
+    "fact_sales": 338799
+  },
+  "kpis": {
+    "ltm_net_revenue": 708320253.0,
+    "ytd_2026": 664725443.0,
+    "ytd_2025": 473320188.0,
+    "ltm_orders": 85685.0,
+    "ltm_customers": 23031.0,
+    "ltm_aov": 9148.824016429438,
+    "ltm_gm_pct": 0.1269169983482072,
+    "ltm_cm_pct": 0.10279969199751071,
+    "ltm_late_rate": 0.1143243723434788,
+    "ltm_fail_rate": 0.09643461516017973,
+    "ytd_yoy_growth": 0.40438852990567975,
+    "repeat_customer_rate": 0.800956134117191
+  },
+  "forecast_wape_units": {
+    "seasonal_naive": 0.1729,
+    "holt_winters": 0.1275,
+    "gbm": 0.1191
+  },
+  "churn": {
+    "best_model": "Gradient Boosting",
+    "scored_customers": 22743,
+    "high_risk_customers": 8802,
+    "contribution_at_risk_90d": 9925105.958397735,
+    "campaign_targets": 1131,
+    "campaign_expected_net_benefit": 172212.7756412728,
+    "offer_cost": 250.0,
+    "assumed_save_rate": 0.15,
+    "roc_auc": 0.7985
+  },
+  "ab_test": {
+    "srm_p_value": 0.2997481522021247,
+    "sessions": {
+      "control": 69806,
+      "treatment": 70194
+    },
+    "interaction_p_value": 0.0009287321546619671,
+    "aov_guardrail_p_value": 0.5828129689015747,
+    "novelty_trend_p_value": 0.022870224181636326,
+    "weekly_rel_lift": [
+      0.1781,
+      0.1348,
+      0.0949,
+      -0.0056
+    ]
+  },
+  "insights": [
+    {
+      "area": "Growth",
+      "headline": "Net revenue \u20b966.5 Cr YTD 2026, +40.4% YoY (Jan-Nov like-for-like)",
+      "detail": "Tier-2/3 cities rose from 34.9% to 48.5% of revenue (2023 to 2026); Tier-3 grew 70.6% YoY in 2026. Oct-Nov alone delivered 21.2% of 2025 revenue.",
+      "action": "Plan inventory, staffing and marketing around the Sep-Nov festive window; prioritise Tier-2/3 expansion."
+    },
+    {
+      "area": "Profitability",
+      "headline": "Gross margin 12.7%, contribution margin 10.3% (last 12 months)",
+      "detail": "Electronics is 55.8% of revenue at 5.7% margin, while Fashion earns 44.5% and Beauty 43.9%.",
+      "action": "Grow high-margin Fashion/Beauty share via cross-sell; use Electronics as traffic driver, not profit centre."
+    },
+    {
+      "area": "Promotions",
+      "headline": "2026 Big Festive Sale: +57% daily GMV but -18.9% gross margin",
+      "detail": "Elasticities (Appliances -1.08, Electronics -1.03, Fashion -0.81) are far below break-even levels, so a further 10% discount cuts gross profit in every category. Low-uplift 2025 events: Republic Day Sale, End of Season Sale, Independence Day Sale, Year End Sale.",
+      "action": "Replace blanket discounts with targeted, margin-floored offers; cut or redesign events with <5% uplift."
+    },
+    {
+      "area": "Operations",
+      "headline": "A late first delivery cuts 90-day repeat rate from 60.9% to 48.1% (-12.8 pp)",
+      "detail": "Tier-3 late-delivery rate is 22.7% vs 7.6% in Tier-1. COD orders fail (cancel/RTO + return) 20.0% of the time vs 9.3% for prepaid.",
+      "action": "Add Tier-3 last-mile partners / dark stores; guarantee first-order SLA; incentivise prepaid (UPI cashback) over COD."
+    },
+    {
+      "area": "Acquisition",
+      "headline": "Referral returns 5.6x LTV:CAC vs 2.2x for Influencer",
+      "detail": "CAC ranges from \u20b9565 to \u20b91,400; Referral/Organic cohorts also retain best (month-6 retention 24.4% for Referral).",
+      "action": "Shift budget from Influencer to Referral programmes; judge channels on LTV:CAC, not CAC alone."
+    },
+    {
+      "area": "Customers",
+      "headline": "Champions are 17.1% of buyers but 38.7% of lifetime revenue",
+      "detail": "'Can't Lose Them' (3,454 customers) generated 22.3% of revenue but have been inactive ~710 days on average.",
+      "action": "Run segment-specific CRM journeys (see RFM action table)."
+    },
+    {
+      "area": "Churn model",
+      "headline": "Gradient Boosting predicts 90-day churn with out-of-time AUC 0.798",
+      "detail": "8,802 active customers are high-risk; \u20b999.3 lakh of 90-day contribution at risk. Top drivers: recency_days, overdue_ratio, avg_gap_days, tenure_days.",
+      "action": "Target 1,131 customers where expected benefit > \u20b9250 offer cost (expected net +\u20b91.7 lakh at an assumed 15% save rate)."
+    },
+    {
+      "area": "Demand forecast",
+      "headline": "Global GBM forecast WAPE 11.9% vs 12.8% Holt-Winters and 17.3% seasonal-naive",
+      "detail": "Next 13 weeks: 55,098 units (peak week 21 Dec 2026: 5,101). Largest volume: Fashion (17,202 units).",
+      "action": "Use the inventory plan (safety stock and reorder points at 95% service level) for Dec-Feb replenishment."
+    },
+    {
+      "area": "Experiment",
+      "headline": "Checkout redesign: +9.8% conversion overall (p=0.0005), driven by mobile",
+      "detail": "Mobile +18.0% (p<0.001); desktop -1.7% (p=0.68, not significant). Revenue/session +\u20b911.2 on mobile; no SRM (p=0.30); AOV guardrail unchanged (p=0.58).",
+      "action": "Ship to mobile with a 10% holdout to confirm the long-run lift (it declined week over week); keep desktop on control and iterate."
+    },
+    {
+      "area": "Cross-sell",
+      "headline": "Strongest basket affinities: Fitness Equipment + Sportswear (lift 9.6); Storage + Cookware (lift 6.2); Haircare + Grooming (lift 6.1)",
+      "detail": "Association rules mined at sub-category level across all multi-category orders.",
+      "action": "Use the pairs for 'frequently bought together' bundles and post-purchase recommendations."
+    },
+    {
+      "area": "Markets",
+      "headline": "Top opportunity cities: Delhi, Indore, Hyderabad",
+      "detail": "High growth but delivery issues (>15% late): Udaipur, Varanasi, Mysuru, Raipur.",
+      "action": "Expand marketing in high-score cities; fix last-mile before scaling spend in flagged cities."
+    }
+  ],
+  "runtime_seconds": 33.1
+}
